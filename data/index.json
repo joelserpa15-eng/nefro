@@ -1,6 +1,11 @@
 {
-  "current": "2026-W47",
+  "current": "2026-W48",
   "weeks": [
+    {
+      "id": "2026-W48",
+      "label": "30 de noviembre – 6 de diciembre, 2026",
+      "file": "articles-2026-W48.json"
+    },
     {
       "id": "2026-W47",
       "label": "23 – 29 de noviembre, 2026",
@@ -15,11 +20,6 @@
       "id": "2026-W45",
       "label": "9 – 15 de noviembre, 2026",
       "file": "articles-2026-W45.json"
-    },
-    {
-      "id": "2026-W44",
-      "label": "2 – 8 de noviembre, 2026",
-      "file": "articles-2026-W44.json"
     }
   ]
 }

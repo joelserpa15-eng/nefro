@@ -1,62 +1,88 @@
 {
-  "week": "2026-W47",
-  "weekLabel": "23 – 29 de noviembre, 2026",
-  "lastUpdated": "2026-11-23T19:05:30Z",
+  "week": "2026-W48",
+  "weekLabel": "30 de noviembre – 6 de diciembre, 2026",
+  "lastUpdated": "2026-11-30T20:03:21Z",
   "stats": {
-    "total": 2,
-    "metaAnalysis": 0,
+    "total": 3,
+    "metaAnalysis": 1,
     "systematicReview": 0,
     "rct": 1
   },
   "subspecialties": [
     {
-      "id": "glomerulopatias",
-      "name": "Glomerulopatías",
-      "color": "#6A1B9A",
+      "id": "hta-renal",
+      "name": "Hipertensión y Riñón",
+      "color": "#AD1457",
       "articles": [
         {
-          "id": "glomerulopatias-42912700",
-          "title": "Ravulizumab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+          "id": "hta-renal-43084787",
+          "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum",
           "journal": "New England Journal of Medicine",
-          "authors": "Barratt J, Farag YMK, Rice K, Cammett TJ, et al.",
+          "authors": "Bidel Z, Nazarzadeh M, Mihaylova B, Yang Q, et al.",
           "year": 2026,
-          "doi": "10.1056/NEJMoa2607544",
-          "url": "https://doi.org/10.1056/NEJMoa2607544",
-          "evidenceLevel": "Ensayo Clínico Aleatorizado",
-          "evidenceRank": 3,
-          "abstract": "BACKGROUND: In patients with IgA nephropathy, complement activation drives glomerular inflammation, which leads to hematuria, proteinuria, and nephron loss. Ravulizumab is a terminal complement inhibitor that prevents formation of C5a and C5b-9. METHODS: In this phase 3 trial, we enrolled adults with IgA nephropathy who had an estimated glomerular filtration rate of at least 30 ml per minute per 1.73 m2 of body-surface area and proteinuria (24-hour urinary protein-to-creatinine ratio [with protein and creatinine both measured in grams] of ≥0.75 or total urinary protein excretion of ≥1.0 g per day), despite standard therapy. Patients were randomly assigned in a 1:1 ratio to receive an intravenous infusion of either ravulizumab or placebo every 8 weeks. In the prespecified interim analysis, the primary efficacy end point was the change from baseline in the 24-hour urinary protein-to-creatinine ratio at week 34. Safety was also assessed. RESULTS: In all, 485 patients underwent randomization, with 240 patients assigned to the ravulizumab group and 245 to the placebo group; 352 patients (176 in each group) were included in the interim analysis. In the ravulizumab group, the geometric mean 24-hour urinary protein-to-creatinine ratio at baseline and at week 34 was 1.56 and 0.83, respectively; in the placebo group, it was 1.60 and 1.48, respectively. At week 34, a significant reduction in the geometric mean 24-hour urinary protein-to-creatinine ratio was observed with ravulizumab (-46.6%) as compared with the reduction observed with placebo (-5.6%), corresponding to an adjusted geometric mean 24-hour urinary protein-to-creatinine ratio that was 43.4% (99% confidence interval, 30.1 to 54.2) lower with ravulizumab than with placebo (P<0.001). Adverse events occurred in 69.5% of the patients receiving ravulizumab and in 75.8% of those receiving placebo; serious adverse events occurred in 4.6% and 9.0%, respectively. No meningococcal infections or deaths occurred. CONCLUSIONS: In adults with IgA nephropathy, ravulizumab resulted in a significantly greater reduction in the protein-to-creatinine ratio than placebo at week 34. (Funded by Alexion, AstraZeneca Rare Disease Unit; I CAN ClinicalTrials.gov number, NCT06291376; EU Clinical Trials number, 2023-507851-31-00.).",
-          "keyFindings": "In adults with IgA nephropathy, ravulizumab resulted in a significantly greater reduction in the protein-to-creatinine ratio than placebo at week 34. (Funded by Alexion, AstraZeneca Rare Disease Unit; I CAN ClinicalTrials.gov number, NCT06291376; EU Clinical Trials number, 2023-507851-31-00.).",
+          "doi": "10.1056/NEJMoa2607848",
+          "url": "https://doi.org/10.1056/NEJMoa2607848",
+          "evidenceLevel": "Meta-análisis",
+          "evidenceRank": 1,
+          "abstract": "BACKGROUND: Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear. METHODS: We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%). RESULTS: We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles. CONCLUSIONS: Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+          "keyFindings": "Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
           "source": "PubMed",
           "clinicalImpact": {
-            "score": 83,
+            "score": 90,
             "label": "Alta",
-            "rationale": "RCT publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+            "rationale": "Meta-análisis publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
           }
         }
       ]
     },
     {
-      "id": "trasplante",
-      "name": "Trasplante Renal",
-      "color": "#00695C",
+      "id": "dialisis",
+      "name": "Terapia Renal Sustitutiva",
+      "color": "#0277BD",
       "articles": [
         {
-          "id": "trasplante-42862588",
-          "title": "Development and Validation of an Adult Medical Urgency Score for US Donor Heart Allocation",
-          "journal": "JAMA",
-          "authors": "Lyden GR, White M, Ahn DJ, Menteer J, et al.",
+          "id": "dialisis-42096518",
+          "title": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Lu J, Zhou Y, Pang S, Lai R, et al.",
           "year": 2026,
-          "doi": "10.1001/jama.2026.17403",
-          "url": "https://doi.org/10.1001/jama.2026.17403",
-          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
-          "evidenceRank": 4,
-          "abstract": "IMPORTANCE: One in 5 heart transplant candidates in the US die or are delisted without transplant. Donor hearts are currently allocated by a 6-status therapy-based system criticized for limited risk stratification and susceptibility to gaming. OBJECTIVE: To develop a new heart allocation policy based on an objective medical urgency score that ranks candidates based on the interaction between physiology and mechanical circulatory support. DESIGN, SETTING, AND PARTICIPANTS: Registry-based observational study using data from the US organ transplant system. All adult (aged ≥18 years) heart transplant candidates from January 2019 to August 2025 were included, split into training (2019-2023), validation (2023-2024), and test (2024-2025) datasets. MAIN OUTCOMES AND MEASURES: A marginal structural model of 6-week mortality without transplant was estimated (the US Candidate Risk Score [US-CRS]). Eight models were compared in held-out data by weighted time-dependent area under the curve (AUC) and calibration by status. Finally, US-CRS was converted into an allocation policy and a match-run simulation of waitlist reordering was performed compared with the current 6-status system. RESULTS: Adult heart transplant candidates were partitioned into consecutive training (n = 21 859), validation (n = 7897), and test (n = 8256) datasets (mean [SD] age, 53 [13] years; 74% male). The chosen US-CRS model included 5 laboratory values and 4 therapeutic devices (durable left ventricular assist device, intra-aortic balloon pump, microaxial flow pump, and advanced mechanical circulatory support). In test-set cross-sections of candidates actively waiting on the same calendar date, US-CRS had similar or significantly higher time-dependent AUC than the current 6-status system (mean AUC, 0.807 vs 0.693, respectively) and acceptable calibration by status, especially for candidates who received their status by exception. In match-run analysis (n = 45 530 donor hearts), a US-CRS-based system led to 67% of transplant recipients moving down in rank order and increased observed 6-week transplant-censored mortality for the first candidate on the match run from 11.2% (95% CI, 10.1%-12.5%) under the current system to 15.7% (95% CI, 13.9%-17.6%) under the US-CRS-based system. CONCLUSIONS AND RELEVANCE: In this registry-based study of US heart transplant candidates, a US-CRS-based allocation system prioritized sicker candidates with higher mortality without transplant compared with the current medical urgency statuses.",
-          "keyFindings": "CONCLUSIONS AND RELEVANCE: In this registry-based study of US heart transplant candidates, a US-CRS-based allocation system prioritized sicker candidates with higher mortality without transplant compared with the current medical urgency statuses.",
+          "doi": "10.1093/ndt/gfag105",
+          "url": "https://doi.org/10.1093/ndt/gfag105",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake. METHODS: Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their final dialysis modality was decided or 6 months after enrollment. The primary study outcome was change in PD choice. RESULTS: A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95% CI: 1.19-3.50, P = .010], prior knowledge of KRT (OR = 2.09, 95% CI: 1.12-3.89, P = .021) and higher education level (OR = 3.11, 95% CI: 1.18-8.16, P = .021, ref: illiterate/primary school) were independent determinants associated with an increased likelihood of PD choice. There was no significant difference in the assessment results of self-care PD ability between patients who chose PD and those who selected hemodialysis. CONCLUSIONS: Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "keyFindings": "Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
           "source": "PubMed",
           "clinicalImpact": {
-            "score": 45,
+            "score": 60,
             "label": "Moderada",
-            "rationale": "Estudio de cohorte en JAMA — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nefrolitiasis",
+      "name": "Nefrolitiasis y Uropatías",
+      "color": "#E65100",
+      "articles": [
+        {
+          "id": "nefrolitiasis-42096532",
+          "title": "Lanthanum carbonate does not reduce urinary oxalate excretion in hyperoxaluric kidney stone formers",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Van de Perre E, Tielemans C, De Clerck D, Pozdzik A, et al.",
+          "year": 2026,
+          "doi": "10.1093/ndt/gfag103",
+          "url": "https://doi.org/10.1093/ndt/gfag103",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND AND HYPOTHESIS: Hyperoxaluria is an important risk factor for kidney stone formation. Currently available treatment options for idiopathic hyperoxaluria have limited efficacy and are difficult to maintain in the long-term. Preclinical data suggested that lanthanum carbonate (LaCa) might efficiently bind oxalate. In this multicenter, open-label, dose-response study, we assessed the efficacy and safety of LaCa in the reduction of urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. METHODS: Stone formers with urinary oxalate excretion >45 mg/24 h were treated with LaCa at a dose of 750 mg daily during a first 14-day treatment period, followed by a second 14-day treatment period with 1500 mg LaCa daily. The study was powered for the primary efficacy endpoint of detecting a ≥20% urinary oxalate excretion reduction after the first treatment period (AFTP). Secondary endpoints were the incremental reduction of urinary oxalate excretion with LaCa dose increase to 1500 mg during the second treatment period and the effect on serum phosphate and urinary phosphate excretion. RESULTS: Forty-four patients started the study, 42 completed the 2 months follow-up. LaCa treatment with both the 750 and 1500 mg dose had no effect on urinary oxalate excretion [52.0 mg/24 h at baseline (BL), 49.1 mg/24 h AFTP (P = .25), and 52.6 mg/24 h after second treatment period (ASTP; P = .01 compared to AFTP, P = .86 compared to BL)]. Urinary phosphate/creatinine ratio and fractional excretion (FE) of phosphate decreased significantly after treatment with 1500 mg LaCa (17.1 mmol/g at BL, 15.2 mmol/g ASTP, P = .003 for urinary phosphate/creatinine ratio and 16.6% at BL, 14.7% ASTP, P = .002 for FE phosphate), while LaCa had no effect on serum phosphate (0.97 mmol/l at BL, 0.95 mmol/l ASTP, P = .29). CONCLUSION: Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "keyFindings": "Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
         }
       ]

@@ -1,0 +1,91 @@
+{
+  "week": "2026-W48",
+  "weekLabel": "30 de noviembre – 6 de diciembre, 2026",
+  "lastUpdated": "2026-11-30T20:03:21Z",
+  "stats": {
+    "total": 3,
+    "metaAnalysis": 1,
+    "systematicReview": 0,
+    "rct": 1
+  },
+  "subspecialties": [
+    {
+      "id": "hta-renal",
+      "name": "Hipertensión y Riñón",
+      "color": "#AD1457",
+      "articles": [
+        {
+          "id": "hta-renal-43084787",
+          "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum",
+          "journal": "New England Journal of Medicine",
+          "authors": "Bidel Z, Nazarzadeh M, Mihaylova B, Yang Q, et al.",
+          "year": 2026,
+          "doi": "10.1056/NEJMoa2607848",
+          "url": "https://doi.org/10.1056/NEJMoa2607848",
+          "evidenceLevel": "Meta-análisis",
+          "evidenceRank": 1,
+          "abstract": "BACKGROUND: Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear. METHODS: We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%). RESULTS: We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles. CONCLUSIONS: Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+          "keyFindings": "Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 90,
+            "label": "Alta",
+            "rationale": "Meta-análisis publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dialisis",
+      "name": "Terapia Renal Sustitutiva",
+      "color": "#0277BD",
+      "articles": [
+        {
+          "id": "dialisis-42096518",
+          "title": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Lu J, Zhou Y, Pang S, Lai R, et al.",
+          "year": 2026,
+          "doi": "10.1093/ndt/gfag105",
+          "url": "https://doi.org/10.1093/ndt/gfag105",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake. METHODS: Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their final dialysis modality was decided or 6 months after enrollment. The primary study outcome was change in PD choice. RESULTS: A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95% CI: 1.19-3.50, P = .010], prior knowledge of KRT (OR = 2.09, 95% CI: 1.12-3.89, P = .021) and higher education level (OR = 3.11, 95% CI: 1.18-8.16, P = .021, ref: illiterate/primary school) were independent determinants associated with an increased likelihood of PD choice. There was no significant difference in the assessment results of self-care PD ability between patients who chose PD and those who selected hemodialysis. CONCLUSIONS: Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "keyFindings": "Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 60,
+            "label": "Moderada",
+            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nefrolitiasis",
+      "name": "Nefrolitiasis y Uropatías",
+      "color": "#E65100",
+      "articles": [
+        {
+          "id": "nefrolitiasis-42096532",
+          "title": "Lanthanum carbonate does not reduce urinary oxalate excretion in hyperoxaluric kidney stone formers",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Van de Perre E, Tielemans C, De Clerck D, Pozdzik A, et al.",
+          "year": 2026,
+          "doi": "10.1093/ndt/gfag103",
+          "url": "https://doi.org/10.1093/ndt/gfag103",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND AND HYPOTHESIS: Hyperoxaluria is an important risk factor for kidney stone formation. Currently available treatment options for idiopathic hyperoxaluria have limited efficacy and are difficult to maintain in the long-term. Preclinical data suggested that lanthanum carbonate (LaCa) might efficiently bind oxalate. In this multicenter, open-label, dose-response study, we assessed the efficacy and safety of LaCa in the reduction of urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. METHODS: Stone formers with urinary oxalate excretion >45 mg/24 h were treated with LaCa at a dose of 750 mg daily during a first 14-day treatment period, followed by a second 14-day treatment period with 1500 mg LaCa daily. The study was powered for the primary efficacy endpoint of detecting a ≥20% urinary oxalate excretion reduction after the first treatment period (AFTP). Secondary endpoints were the incremental reduction of urinary oxalate excretion with LaCa dose increase to 1500 mg during the second treatment period and the effect on serum phosphate and urinary phosphate excretion. RESULTS: Forty-four patients started the study, 42 completed the 2 months follow-up. LaCa treatment with both the 750 and 1500 mg dose had no effect on urinary oxalate excretion [52.0 mg/24 h at baseline (BL), 49.1 mg/24 h AFTP (P = .25), and 52.6 mg/24 h after second treatment period (ASTP; P = .01 compared to AFTP, P = .86 compared to BL)]. Urinary phosphate/creatinine ratio and fractional excretion (FE) of phosphate decreased significantly after treatment with 1500 mg LaCa (17.1 mmol/g at BL, 15.2 mmol/g ASTP, P = .003 for urinary phosphate/creatinine ratio and 16.6% at BL, 14.7% ASTP, P = .002 for FE phosphate), while LaCa had no effect on serum phosphate (0.97 mmol/l at BL, 0.95 mmol/l ASTP, P = .29). CONCLUSION: Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "keyFindings": "Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    }
+  ]
+}
