@@ -1,0 +1,608 @@
+{
+  "week": "2026-W49",
+  "weekLabel": "7 – 13 de diciembre, 2026",
+  "lastUpdated": "2026-12-07T20:38:15Z",
+  "stats": {
+    "total": 28,
+    "metaAnalysis": 2,
+    "systematicReview": 3,
+    "rct": 11
+  },
+  "subspecialties": [
+    {
+      "id": "erca",
+      "name": "Enfermedad Renal Crónica",
+      "color": "#1565C0",
+      "articles": [
+        {
+          "id": "erca-42561164",
+          "title": "Galectin-3 in cardiorenal syndrome: a systematic review and meta-analysis",
+          "journal": "Journal of Nephrology",
+          "authors": "Zhou Y, Liang Y, Shen Z, Lun Z, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag214",
+          "url": "https://doi.org/10.1093/joneph/aajag214",
+          "evidenceLevel": "Meta-análisis",
+          "evidenceRank": 1,
+          "abstract": "BACKGROUND: Galectin-3 (Gal-3) regulates cell adhesion, apoptosis, inflammation, and immune activation. Recent studies on Gal-3 in renocardiac syndrome (RCS) and cardiorenal syndrome (CRS) have yielded conflicting results. This meta-analysis systematically evaluated Gal-3 in predicting cardiorenal syndrome subtypes and mortality. METHODS: We searched PubMed, EMBASE, The Cochrane Library, Web of Science, and the China National Knowledge Infrastructure (CNKI) for papers investigating the relationship between serum Gal-3 levels and cardiorenal syndrome, from database inception to July 10, 2025, with an updated search conducted on March 1, 2026. Observational studies evaluating Gal-3 in relation to cardiorenal syndrome incidence and mortality, heart failure (HF) mortality, and chronic kidney disease (CKD) mortality were included. RESULTS: A total of 281 articles were retrieved, and 22 were ultimately included after screening. High Gal-3 levels significantly predicted incident HF in CKD patients (Hazard Ratio [HR]: 1.19; 95% Confidence Interval [CI]: 1.10-1.28; P < .0001) and predicted all-cause mortality in CKD patients (HR: 2.45; 95% CI: 1.37-4.37; P = .002). In HF patients, elevated Gal-3 levels were associated with a higher risk of cardiorenal syndrome (Odds Ratio [OR]: 1.12; 95% CI: 1.03-1.22; P = .01), and also predicted all-cause mortality (HR: 1.55; 95% CI: 1.33-1.82; P < .00001). Finally, the two included studies indicated that Gal-3 was significantly associated with all-cause mortality in cardiorenal syndrome patients. CONCLUSIONS: Gal-3 may serve as a significant predictor for the incidence of Type 2 and Type 4 cardiorenal syndrome, the risk of mortality in HF and CKD patients, and all-cause mortality in cardiorenal syndrome patients. REGISTRATION: PROSPERO registration number: CRD420251083009.",
+          "keyFindings": "Gal-3 may serve as a significant predictor for the incidence of Type 2 and Type 4 cardiorenal syndrome, the risk of mortality in HF and CKD patients, and all-cause mortality in cardiorenal syndrome patients.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 75,
+            "label": "Alta",
+            "rationale": "Meta-análisis publicado en Journal of Nephrology con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
+        {
+          "id": "erca-42811736",
+          "title": "Finerenone in IgA nephropathy: a systematic review of real-world studies",
+          "journal": "Journal of Nephrology",
+          "authors": "Yang C, Chen P, Xiong J",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag228",
+          "url": "https://doi.org/10.1093/joneph/aajag228",
+          "evidenceLevel": "Revisión Sistemática",
+          "evidenceRank": 2,
+          "abstract": "BACKGROUND: Finerenone, a non-steroidal mineralocorticoid receptor antagonist, is increasingly used as add-on therapy for residual proteinuria in IgA nephropathy (IgAN), yet its efficacy and safety have not been systematically evaluated. METHODS: We systematically searched PubMed and Embase from inception to March 10, 2026, for studies reporting efficacy or safety outcomes of finerenone in adults (≥18 years) with IgAN. Two reviewers independently extracted data and assessed risk of bias. RESULTS: Nine retrospective studies with 937 participants were included: 4 comparisons of finerenone plus renin-angiotensin system inhibitors (RASi) versus RASi alone, 2 studies of finerenone with concomitant sodium-glucose cotransporter 2 (SGLT2) inhibitors, and 3 single-arm studies. No study was at low risk of bias. In controlled studies, proteinuria changed over 3-6 months by -15.4% to -54.6% with finerenone versus -32.5% to +18.2% in controls, corresponding to between-group differences of -12.6% to -33.6%. Proteinuria reduction appeared greater when finerenone was combined with SGLT2i. eGFR remained stable over short-term follow-up, and reported hyperkalemia incidence ranged from 0% to 22.7%. CONCLUSION: Early real-world evidence suggests that finerenone provides clinically meaningful short-term proteinuria reduction in IgAN, with an acceptable safety profile and possibly greater benefit alongside SGLT2 inhibitors.",
+          "keyFindings": "Early real-world evidence suggests that finerenone provides clinically meaningful short-term proteinuria reduction in IgAN, with an acceptable safety profile and possibly greater benefit alongside SGLT2 inhibitors.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 55,
+            "label": "Moderada",
+            "rationale": "Revisión sistemática en Journal of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "erca-42778148",
+          "title": "Results from the Phase 2 Explore-CKD Trial of lorundrostat, a novel aldosterone synthase inhibitor, in participants with uncontrolled hypertension, chronic kidney disease, and albuminuria",
+          "journal": "Kidney International",
+          "authors": "Weir MR, Bhaduri S, Lee K, Galvez OG, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.08.021",
+          "url": "https://doi.org/10.1016/j.kint.2026.08.021",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "INTRODUCTION: Dysregulated aldosterone plays an important role in the pathogenesis of hypertension (HTN) and chronic kidney disease (CKD). Lorundrostat, a highly selective aldosterone synthase inhibitor, has demonstrated efficacy and safety for uncontrolled HTN (uHTN) and treatment-resistant HTN in multiple well-controlled clinical trials, although its efficacy in patients with uHTN and CKD is not fully established. METHODS: This was a randomized, double-blind, placebo-controlled, crossover trial of lorundrostat (25 mg/day) added to a sodium-glucose cotransporter-2 inhibitor (SGLT2i) in adults with uHTN, CKD, and albuminuria on stable treatment with a renin-angiotensin-aldosterone system blocker. Participants were randomized to lorundrostat-placebo or placebo-lorundrostat in four-week treatment sequences with a four-week washout period. The primary end point was change in automated office systolic blood pressure (AOSBP). Other endpoints included change in urine albumin-creatinine ratio (UACR) and estimated glomerular filtration rate (eGFR). RESULTS: The 59 participants had a mean age of 64.6 years, mean body mass index of 33 kg/m2, and 76% had type 2 diabetes. At baseline, mean AOSBP was 149±10.4 mm Hg, geometric mean UACR (spot) was 516.8±2.51 mg/g, and cystatin C-eGFR was 43±15.0 mL/min per 1.73 m2. Least squares mean change in AOSBP was -1.8 mm Hg (95% Confidence Interval, -5.6, 2.1) with placebo and -9.3 mm Hg (-13.1, -5.4) with lorundrostat (placebo-adjusted, - 7.5 mm Hg (-12.3, -2.7)). Reduction in geometric mean of UACR was 30.5% (-41.0, -18.2) placebo-adjusted, 25.6% (-37.7, -11.2). eGFR decreased from 42.9±15.2 to 40.1±16.0 mL/min per 1.73 m2 with lorundrostat and from 42.9±15.1 to 42.1±15.8 mL/min per 1.73 m2 with placebo. Three participants discontinued treatment due to adverse events (hyperkalemia/CKD worsening, acute kidney injury, and retinal detachment). CONCLUSIONS: Lorundrostat added to SGLT2i reduced AOSBP and albuminuria in patients with uHTN and CKD and was associated with an acceptable safety profile. The observed reduction in albuminuria may suggest a potential cardiorenal benefit. However, longer-term studies are needed to determine whether these findings translate into durable kidney or cardiovascular outcomes. TRIAL REGISTRATION: Registered at ClinicalTrials.gov with study number NCT06150924.",
+          "keyFindings": "Lorundrostat added to SGLT2i reduced AOSBP and albuminuria in patients with uHTN and CKD and was associated with an acceptable safety profile. The observed reduction in albuminuria may suggest a potential cardiorenal benefit. However, longer-term studies are needed to determine whether these findings translate into durable kidney or cardiovascular outcomes. TRIAL",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 64,
+            "label": "Moderada",
+            "rationale": "RCT en Kidney International — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "erca-42767319",
+          "title": "Normoproteic Plant-Dominant Protein Diets, Uremic Toxins, and Gut Microbiota in Patients With Advanced CKD: A Randomized Controlled Trial",
+          "journal": "American Journal of Kidney Diseases",
+          "authors": "Uwatoko R, Sakaguchi Y, Oka T, Doi Y, et al.",
+          "year": 2026,
+          "doi": "10.1053/j.ajkd.2026.07.008",
+          "url": "https://doi.org/10.1053/j.ajkd.2026.07.008",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "RATIONALE & OBJECTIVE: Plant-dominant protein diets may ameliorate metabolic disturbances associated with chronic kidney disease (CKD), such as uremia and gut microbiota dysbiosis, although interventional evidence remains limited. This trial investigated their effects on uremic toxins and other metabolic disorders in patients with advanced CKD. STUDY DESIGN: Randomized controlled trial. SETTING & PARTICIPANTS: 36 Japanese patients with an estimated glomerular filtration rate (eGFR) < 20 mL/min/1.73 m2 and serum potassium levels < 5.5 mEq/L, who received renin-angiotensin system inhibitors. INTERVENTION: Patients were randomly assigned to receive preprepared normoproteic (0.8 g/kg/day) diets in which 70% (plant-protein diet group) or 50% (control group) of total protein was derived from plant sources for 4 weeks. OUTCOME: The co-primary outcomes were serum indoxyl sulfate (IS), p-cresyl sulfate (PCS), and trimethylamine N-oxide (TMAO). Secondary outcomes included venous bicarbonate, serum short-chain fatty acids (SCFAs), and 16S rRNA sequencing of fecal microbiota. RESULTS: Thirty-six patients were randomized (18 per group). Their median eGFR was 13 (IQR, 10-17) mL/min/1.73 m2, and 55% were women. After 4 weeks, 34 patients (94%) reported good adherence to the study diets. Serum TMAO levels were significantly reduced in the 70% plant-protein diet group compared with the control group (between-group difference, -4.6 [95% CI, -7.2 to -2.0] μg/mL; false discovery rate [FDR]-adjusted P = 0.003), whereas no significant between-group differences were observed for IS (-0.8 [95% CI, -2.5 to 0.9] μg/mL; FDR-adjusted P = 0.5) or PCS (-0.9 [95% CI, -5.1 to 3.4] μg/mL; FDR adjusted P = 0.7). The plant-protein diet increased venous bicarbonate, serum calcium, and serum acetate while reducing parathyroid hormone. Proinflammatory gut microbiota genera decreased while SCFA-producing genera increased with the plant-protein diet. Changes in serum potassium did not differ significantly between groups. LIMITATIONS: Small sample size and short intervention period. CONCLUSIONS: A normoproteic 70% plant-protein diet reduced TMAO, favorably modulated gut microbiota, and did not cause an increase in serum potassium in patients with far-advanced CKD. TRIAL REGISTRATION: Registered at Clinicaltrials.gov with study number NCT05350098. PLAIN-LANGUAGE SUMMARY: Plant-dominant protein diets may mitigate chronic kidney disease (CKD)-related metabolic disturbances including uremia and gut dysbiosis. In this randomized controlled trial, 36 Japanese patients with advanced CKD received preprepared diets for 4 weeks, with plant-derived protein content either 70% (plant-protein diet group) or 50% (control group) of total protein. Trimethylamine N-oxide, a gut microbiota-derived uremic toxin, was reduced in the 70% plant-protein diet group compared with the control group. The 70% plant-protein diet increased venous bicarbonate levels and serum acetate levels (the predominant short-chain fatty acid). The 70% plant-protein diet also favorably modulated gut microbiota. Serum potassium levels did not differ significantly between groups. Plant-dominant protein diets may ameliorate CKD-related metabolic disturbances without increasing serum potassium levels.",
+          "keyFindings": "A normoproteic 70% plant-protein diet reduced TMAO, favorably modulated gut microbiota, and did not cause an increase in serum potassium in patients with far-advanced CKD. TRIAL",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 72,
+            "label": "Alta",
+            "rationale": "RCT publicado en American Journal of Kidney Diseases con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
+        {
+          "id": "erca-43137048",
+          "title": "Weight loss with or without behavioral intervention and clinical outcomes in chronic kidney disease: insights from the FROM-J 10 study",
+          "journal": "Journal of Nephrology",
+          "authors": "Kitamura M, Nishino T, Torigoe K, Saito C, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag024",
+          "url": "https://doi.org/10.1093/joneph/aajag024",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Although weight loss through behavioral modification is recommended for individuals living with obesity and chronic kidney disease (CKD), unintentional weight loss may reflect malnutrition or sarcopenia and be associated with poor outcomes. This study evaluated the prognostic impact of weight loss in patients with CKD with or without multidisciplinary interventions. METHODS: A secondary analysis was conducted using data from 1610 participants in the cluster-randomized FROM-J 10 trial [age: 62.6 ± 8.3 years old, male: 71.8%, estimated glomerular filtration rate (eGFR); 59.1 ± 22.0 mL/min/1.73m2], who were stratified into quintiles based on body weight change during the first six months. Factors associated with early weight loss were assessed using multivariate logistic regression. The primary outcome was a composite of cardiovascular events, initiation of kidney replacement therapy, or a ≥ 50% decline in eGFR. In the original study, participants were allocated to Group A (standard care) or Group B (multidisciplinary care). RESULTS: Low serum total protein and assignment to Group B were independently associated with early weight loss. Patients in the maximum weight reduction quintile (Q1: mean -5.0%) had a significantly higher risk of adverse outcomes in Group A, but not in Group B. No significant associations were observed for renal outcomes alone. CONCLUSIONS: Although body weight loss resulting from multidisciplinary care was not associated with better outcomes, unintentional body weight loss in standard care was associated with poor outcomes in patients with CKD.",
+          "keyFindings": "Although body weight loss resulting from multidisciplinary care was not associated with better outcomes, unintentional body weight loss in standard care was associated with poor outcomes in patients with CKD.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 60,
+            "label": "Moderada",
+            "rationale": "RCT en Journal of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "erca-43057734",
+          "title": "What's the T? Endogenous testosterone and healthy age-related glomerular filtration rate decline in cisgender men",
+          "journal": "Kidney International",
+          "authors": "Miranda EP, Collister D",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.09.013",
+          "url": "https://doi.org/10.1016/j.kint.2026.09.013",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "There are sex/gender differences in glomerular filtration rate (GFR) and chronic kidney disease epidemiology that may be due to biological differences in sex hormones. In the Renal Iohexol Clearance Survey, a prospective observational study in which iohexol plasma clearance measured GFR was assessed longitudinally, testosterone was associated with baseline measured GFR but not measured GFR decline in multivariable regression models. This suggests that endogenous testosterone is not a driver of age-related GFR decline in healthy middle-aged cisgender males.",
+          "keyFindings": "This suggests that endogenous testosterone is not a driver of age-related GFR decline in healthy middle-aged cisgender males.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "erca-42767322",
+          "title": "Carbamylation as a Novel Marker of Coronary Artery Calcification in People With Chronic Kidney Disease: Findings from a Phenome-Wide Association Study in CRIC",
+          "journal": "American Journal of Kidney Diseases",
+          "authors": "Awwad A, Garimella P, Rhee EP, Jankowski J, et al.",
+          "year": 2026,
+          "doi": "10.1053/j.ajkd.2026.06.014",
+          "url": "https://doi.org/10.1053/j.ajkd.2026.06.014",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "RATIONALE & OBJECTIVE: Protein carbamylation, a urea-driven posttranslational protein modification that increases in chronic kidney disease (CKD), affects diverse mechanisms relevant to the excess morbidity and mortality observed in this population. Given urea's ubiquitous presence in the body, we hypothesized that carbamylation would associate with a broad range of clinical phenotypes, specifically cardiovascular diseases. STUDY DESIGN: Observational cohort study. SETTINGS & PARTICIPANTS: 3,111 participants from the CRIC (Chronic Renal Insufficiency Cohort). EXPOSURE: Carbamylation burden assessed by carbamylated albumin (C-Alb). OUTCOME: Clinical phenotypes and coronary artery calcification (CAC) prevalence, severity, and progression. ANALYTICAL APPROACH: A phenome-wide association study evaluated associations between C-Alb and clinical phenotypes. Post-phenome-wide association study analyses examined the association of carbamylation with CAC measured by Agatston and total volume scores. RESULTS: Across 212 phenotypes, multivariable adjusted comparisons identified 47 significant associations between C-Alb and clinical phenotypes after accounting for multiple testing. Serum urea nitrogen showed one of the greatest associations. Among the most significant continuous phenotypes correlated with C-Alb, those within the coronary calcification category exhibited the greatest magnitude of association, prompting additional analysis. A total of 1,046 participants had CAC assessments (median age, 60 years; 46% female; median estimated glomerular filtration rate, 43 mL/min/1.73 m2), with CAC present in 65% and the highest C-Alb quartile showing the greatest prevalence. Cross-sectional analysis revealed that each 1-standard deviation increase in log-transformed C-Alb was associated with 41% greater CAC severity. Longitudinally, among 269 participants with a baseline CAC score of 0, 55 experienced incident CAC, whereas, among 389 with a baseline CAC score greater than 0, 147 showed an annual CAC progression of at least 50 units. C-Alb was associated with progressive CAC in multivariable models adjusting for traditional risk factors. LIMITATIONS: Observational design, residual confounding, and limited power for incident CAC analyses. CONCLUSIONS: Among patients with CKD, our findings showcase a wide range of phenotypic associations with carbamylation, particularly cardiovascular phenotypes. Carbamylation may be an independent risk factor for CAC, suggesting its potential as a therapeutic target to mitigate cardiovascular risk in CKD populations. PLAIN-LANGUAGE SUMMARY: People with chronic kidney disease (CKD) face an increased risk of cardiovascular disease, but the biological drivers of this risk are not fully understood. We studied protein carbamylation, a chemical process that increases as kidney function declines and urea accumulates in the body. In a large CKD cohort, higher carbamylation levels were strongly associated with coronary artery calcification measures, including greater severity and progression over time. Carbamylation was also linked to several other CKD-related health conditions. These findings suggest that carbamylation may play an important role in cardiovascular disease in CKD and could become a target for future therapies.",
+          "keyFindings": "Among patients with CKD, our findings showcase a wide range of phenotypic associations with carbamylation, particularly cardiovascular phenotypes. Carbamylation may be an independent risk factor for CAC, suggesting its potential as a therapeutic target to mitigate cardiovascular risk in CKD populations. PLAIN-LANGUAGE",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aki",
+      "name": "Lesión Renal Aguda",
+      "color": "#C62828",
+      "articles": [
+        {
+          "id": "aki-42785711",
+          "title": "Impact of fluconazole in vasopressin 2 receptor-related congenital arginine vasopressin resistance",
+          "journal": "Kidney International",
+          "authors": "Mortensen LA, Bistrup C, Rittig S, Hertz JM, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.08.024",
+          "url": "https://doi.org/10.1016/j.kint.2026.08.024",
+          "evidenceLevel": "Ensayo Clínico",
+          "evidenceRank": 3,
+          "abstract": "INTRODUCTION: Arginine vasopressin resistance (AVP-R), previously called nephrogenic diabetes insipidus, is a rare inherited disorder characterized by excessive urine output (often over 10 l/d) and a risk of life-threatening dehydration, resulting from kidney collecting duct insensitivity to arginine vasopressin. Currently, no curative treatment exists. Preclinical studies suggest that repurposing the antifungal fluconazole enhances AQP2-mediated water transport. Here, we present results from a clinical intervention study evaluating the effect of fluconazole on 24-hour urine output and urine concentrating ability in patients with congenital AVP-R caused by a pathogenic variant in the AVPR2 gene encoding the receptor of AVP. METHODS: We performed an open-label, nonrandomized intervention in five adult men with AVPR2-related AVP-R. Participants received oral fluconazole 400 mg daily for 14 days, with baseline and follow-up assessments including a water deprivation test. The primary endpoints were 24-hour urine output and urinary concentrating ability. Secondary endpoints included urinary and plasma osmolality, surrogate copeptin secretion, electrolytes, and micturition frequency. Safety and treatment adherence were evaluated weekly. RESULTS: Median fluconazole concentration after treatment was 13.7 μg/ml (range, 12.1-24.4 μg/ml) in plasma and 28.6 μg/ml (range, 22.4-34.7 μg/ml) in urine. Median change in 24-h urine output was +0.8 L (range, -3.6 to +5.7 L) and in urine osmolality -3 mOsm/kg (range, -78 to +25 mOsm/kg), with no change in micturition frequency. During water deprivation, body weight decreased by -2.0 to -2.8 kg at baseline vs. -2.1 to -3.1 kg after treatment, urine osmolality changed by -91 to +222 mOsm/kg vs. -12 to +193 mOsm/kg, and plasma copeptin increased by 4.8 to 16.8 pmol/l vs. 4.2 to 12.9 pmol/l. CONCLUSIONS: Fluconazole treatment did not reduce urine output or improve urine concentrating ability in adult patients with congenital AVP-R.",
+          "keyFindings": "Fluconazole treatment did not reduce urine output or improve urine concentrating ability in adult patients with congenital AVP-R.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 64,
+            "label": "Moderada",
+            "rationale": "RCT en Kidney International — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "aki-42837307",
+          "title": "Cerebral microembolic load during continuous versus intermittent renal replacement therapy in critically ill patients with acute kidney injury (COMET-AKI)",
+          "journal": "Journal of Nephrology",
+          "authors": "Erdoes G, Mühlematter S, Huber M, Kobel B, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag187",
+          "url": "https://doi.org/10.1093/joneph/aajag187",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Microemboli generated during kidney replacement therapy (KRT) may contribute to cerebro-vascular injury in patients with acute kidney injury. Whether different KRT modalities influence cerebral microembolic burden remains uncertain. METHODS: In this single-center, prospective, randomized controlled trial, intensive care unit patients with dialysis-dependent acute kidney injury receiving continuous renal replacement therapy (CRRT) were randomized to continue CRRT or convert to intermittent therapy (IRRT). Doppler assessments were performed during baseline CRRT and after randomization during CRRT or during the first IRRT session after a KRT-free interval. The primary outcome was the between-group difference in total cerebral microemboli count between baseline and the post-randomization assessment. Secondary outcomes included cerebral microemboli type and rates, extracorporeal venous microbubble counts and rates, 30-day mortality, and intensive care unit length of stay. The study was terminated early for technical reasons. RESULTS: Thirty-eight patients were analyzed (CRRT, n = 24; IRRT, n = 14). The median between-group difference in total cerebral microemboli count from baseline to post-randomization assessment was -216 events over 30 minutes (95% Confidence Interval (CI) -919 to 246; P = .79). Venous microbubble counts increased during CRRT but decreased during IRRT, with a between-group difference of -36 975 events (95% CI -63 621 to -15 899; P < .001). No significant differences were detected in 30-day mortality or intensive care unit (ICU) length of stay. CONCLUSIONS: This exploratory study did not detect a statistically significant difference in cerebral microembolic burden between modalities. Larger studies are needed to clarify the clinical and neurological relevance of microembolization during kidney replacement therapy.",
+          "keyFindings": "This exploratory study did not detect a statistically significant difference in cerebral microembolic burden between modalities. Larger studies are needed to clarify the clinical and neurological relevance of microembolization during kidney replacement therapy.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 60,
+            "label": "Moderada",
+            "rationale": "RCT en Journal of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "aki-42950133",
+          "title": "Incidence and Risk Factors of Hepatic Artery Thrombosis and Stenosis After Pediatric Liver Transplantation: Results From the HEPATIC Registry",
+          "journal": "Transplantation",
+          "authors": "Li W, Hartog H, Minetto J, Dip M, et al.",
+          "year": 2026,
+          "doi": "10.1097/TP.0000000000005920",
+          "url": "https://doi.org/10.1097/TP.0000000000005920",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: The incidence and risk factors of hepatic artery complications (HACs), including thrombosis (HAT) and stenosis (HAS), after pediatric liver transplantation (pLT) are not well characterized. This study aimed to assess the incidence and risk factors of HACs after pLT and quantify the screening effort required to identify a single HAC. METHODS: We performed a retrospective multicenter analysis using the HEPATIC registry, including pLTs from 32 centers over a 20-y period. HAC incidence was assessed across subgroups defined by pLT indication, recipient age, donor type, transplant era, and annual center volume. Timing of HAC occurrence and the number needed to screen were analyzed. RESULTS: Among 11 443 pLTs, HACs occurred in 4.8% (HAT 3.6%; HAS 1.2%). Most HACs developed within the first-month posttransplant (82.4%), with HAT peaking in the first 2 wk, whereas HAS was more evenly distributed. The overall incidence increased in 2012-2021 (5.3%), with rising HAS and stable HAT rates. Modifiable factors included living donor transplantation (3.4%) and high-volume centers (3.8%), both associated with lower HAC rates, whereas whole grafts in infants <1 y with biliary atresia (15.3%) were associated with higher incidence (all P < 0.001). Patient-related risk factors included retransplantation following previous HACs (11.3%) and noncirrhotic metabolic diseases (7.6%, both P < 0.001). The number needed to screen ranged from 173 to 1907 and was lower in high-risk groups. CONCLUSIONS: HACs occurred in 4.8% of pLTs, with recent increases driven by HAS. Infants <1 with biliary atresia receiving whole grafts and patients undergoing retransplantation after prior HACs were at the highest risk.",
+          "keyFindings": "HACs occurred in 4.8% of pLTs, with recent increases driven by HAS. Infants <1 with biliary atresia receiving whole grafts and patients undergoing retransplantation after prior HACs were at the highest risk.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "glomerulopatias",
+      "name": "Glomerulopatías",
+      "color": "#6A1B9A",
+      "articles": [
+        {
+          "id": "glomerulopatias-42628835",
+          "title": "A multi-center cohort study evaluated hemoglobinuria as a marker of inflammation in IgA nephropathy",
+          "journal": "Kidney International",
+          "authors": "Vargas-Brochero MJ, Cara A, Angioi A, Lepori N, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.07.021",
+          "url": "https://doi.org/10.1016/j.kint.2026.07.021",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "INTRODUCTION: Hematuria is a hallmark clinical manifestation of IgA nephropathy (IgAN) and largely reflects underlying glomerular inflammation. Despite this, current guidelines prioritize proteinuria and estimated glomerular filtration rate for risk assessment, and the association between urinary findings and underlying histologic lesions remains incompletely characterized. METHODS: Here, we conducted a multicenter retrospective cohort study of patients with biopsy-proven IgAN (July 2015-July 2025) with concurrent urinalysis. Associations between hemoglobinuria (dipstick), hematuria (microscopy), proteinuria and individual Oxford Classification MEST-C components, and composite inflammatory lesions (M1, E1, and/or C1/C2; and E1 and/or C1/C2) were evaluated using unadjusted cohort-specific logistic regression models. Pooled odds ratios (ORs) were estimated using random-effects meta-analysis. RESULTS: Among 441 patients, hemoglobinuria was associated with M1 lesions (pooled OR 1.77, 95% CI 1.25-2.51), E1 lesions (1.75, 1.44-2.11), and crescentic lesions (1.57, 1.20-2.07). Hematuria was also associated with M1 lesions (1.24, 1.14-1.35), E1 lesions (1.22, 1.13-1.31), and C1/C2 lesions (1.18, 1.09-1.28). For the composite outcome (M1, E1, and/or C1/C2), pooled ORs were 2.28 (1.76-2.97) for hemoglobinuria, 1.36 (1.22-1.51) for hematuria, and 1.20 (1.04-1.38) for proteinuria. Hemoglobinuria and hematuria were not associated with chronic lesions, whereas proteinuria was consistently associated with T1/T2 lesions (1.35, 1.20-1.52). CONCLUSIONS: Dipstick hemoglobinuria is associated with histologic markers of active disease in IgAN and may provide clinically relevant information to complement current assessment of disease activity in IgAN.",
+          "keyFindings": "Dipstick hemoglobinuria is associated with histologic markers of active disease in IgAN and may provide clinically relevant information to complement current assessment of disease activity in IgAN.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nefro-diabetica",
+      "name": "Nefropatía Diabética",
+      "color": "#2E7D32",
+      "articles": [
+        {
+          "id": "nefro-diabetica-42648400",
+          "title": "Improving the histologic classification of advanced diabetic nephropathy based on the Transformative Research in Diabetic Nephropathy (TRIDENT) findings",
+          "journal": "Kidney International",
+          "authors": "Mohandes S, Nast CC, Mottl A, Scialla J, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.07.028",
+          "url": "https://doi.org/10.1016/j.kint.2026.07.028",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "INTRODUCTION: Diabetic nephropathy (DN) remains the leading cause of kidney failure worldwide. Histopathologic assessment is the diagnostic standard, and the Renal Pathology Society (RPS) classification system is widely used in clinical practice and research. However, its prognostic performance is limited, particularly in advanced disease. METHODS: To examine this, we used TRIDENT, a multicenter, prospective observational cohort of patients with diabetes undergoing clinically indicated kidney biopsy (176 individuals). Light microscopy features were scored and analyzed by unsupervised k-means clustering to derive the RPS-TRIDENT modification (RPS-TM) classification. Associations between RPS-TM classes and kidney outcomes (death, dialysis initiation, or 40% or more decline in estimated glomerular filtration rate), were evaluated with Kaplan-Meier curves and Cox proportional hazards models. Clinical utility was assessed by decision-curve analysis. An external cohort of 101 individuals was used for validation. RESULTS: The RPS classification showed only modest prognostic discrimination, with no significant survival difference between classes 3 and 4. The RPS-TM classification introduced an additional high-risk category (Class 5) defined by visceral epithelial hyperplasia, which more clearly separated risk groups, modestly improved prediction at one year (area under the curve 0.68 vs. 0.65) and two years (0.75 vs. 0.71), and demonstrated higher net benefit in decision curve analysis. RPS-TM Class 5 had the most rapid progression to kidney failure. CONCLUSIONS: The RPS-TM classification enhances prognostication in DN by identifying a morphologic subgroup characterized by visceral epithelial hyperplasia with aggressive clinical course. This framework offers more precise risk stratification and could guide targeted management and trial design in DN.",
+          "keyFindings": "The RPS-TM classification enhances prognostication in DN by identifying a morphologic subgroup characterized by visceral epithelial hyperplasia with aggressive clinical course. This framework offers more precise risk stratification and could guide targeted management and trial design in DN.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trasplante",
+      "name": "Trasplante Renal",
+      "color": "#00695C",
+      "articles": [
+        {
+          "id": "trasplante-42486389",
+          "title": "Regulatory T cell modulation with selective CD28 blockade and IL-6 receptor antagonist in kidney transplant recipients: Results of CTOT-24-a prospective clinical trial",
+          "journal": "American Journal of Transplantation",
+          "authors": "Chandran S, Tang Q, Leung JC, Armstrong BD, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.ajt.2026.07.016",
+          "url": "https://doi.org/10.1016/j.ajt.2026.07.016",
+          "evidenceLevel": "Ensayo Clínico",
+          "evidenceRank": 3,
+          "abstract": "We hypothesized that combined blockade of CD28 and interleukin-6 would favor regulatory T cells (Tregs) and prevent rejection in a novel calcineurin inhibitor-free immunosuppression regimen. In CTOT-24, a multicenter, prospective, phase I/II, pilot clinical trial, live donor kidney transplant recipients received lulizumab pegol, a novel anti-CD28 domain antibody, and tocilizumab, an anti-IL-6R antibody, for 3 months followed by belatacept and tocilizumab for 3 months. All subjects received antithymocyte globulin, steroids, and mycophenolate mofetil or everolimus. The primary endpoint was the proportion of subjects free of biopsy-proven acute rejection at 6 months posttransplantation. Of 8 treated subjects, 5 discontinued the study therapy prematurely for early acute T cell-mediated rejection, severe neutropenia, and subject preference; 3 completed the regimen without rejection and remained on belatacept, mycophenolate mofetil, and prednisone with a mean estimated glomerular filtration rate of 85.63 mL/min/1.73 m2 at 2 years posttransplantation. There were no cases of antibody-mediated rejection, death, or graft loss. Flow cytometric analyses showed no increase in circulating Tregs under the study regimen and no differences between rejectors and nonrejectors. We conclude that a regimen of combined CD28 and interleukin-6 blockade prevented rejection in only a minority and that alternative strategies are needed to promote Tregs under CD28 blockade. NCT04066114.",
+          "keyFindings": "The primary endpoint was the proportion of subjects free of biopsy-proven acute rejection at 6 months posttransplantation.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 64,
+            "label": "Moderada",
+            "rationale": "RCT en American Journal of Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "trasplante-42767320",
+          "title": "Mental Health, Neurodegenerative, and Cardiovascular Health of Korean Kidney Transplant Recipients in Single-Person Households",
+          "journal": "American Journal of Kidney Diseases",
+          "authors": "Jeon J, Park Y, Kim M, Lee K, et al.",
+          "year": 2026,
+          "doi": "10.1053/j.ajkd.2026.06.012",
+          "url": "https://doi.org/10.1053/j.ajkd.2026.06.012",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "RATIONALE & OBJECTIVE: The prevalence of single-person households is increasing globally. However, the health of kidney transplant recipients (KTRs) who live alone is underexplored. This study investigated the mental health, neurodegenerative, and cardiovascular health outcomes of KTRs living in single-person households. STUDY DESIGN: Nationwide retrospective observational cohort study. SETTING & PARTICIPANTS: 9,134 KTRs who participated in a national health screening program from 2009 to 2017 and were represented in the Korean National Health Insurance Service (NHIS) data. Subcohorts ranging in size from 3,790 to 7,452 KTRs were constructed for each outcome. EXPOSURE: Living in single-person household. OUTCOME: Composite mental health outcome (depression, anxiety, or insomnia), dementia, Parkinson disease, allograft failure, all-cause mortality, and cardiovascular disease (CVD). ANALYTICAL APPROACH: Multivariable Cox proportional hazards models. RESULTS: KTRs in single-person households accounted for 10.0% of the study population and were more likely to belong to the lowest income quintile (52.1% vs 18.8%) and less likely to belong to the highest income quintile (9.5% vs 30.9%; P < 0.001). Over a median follow-up period of 6 years, living in a single-person household was associated with a higher risk of the composite mental health outcome (adjusted HR [AHR], 1.28 [95% CI, 1.02-1.60]), with depression showing the strongest individual association (AHR, 1.42 [95% CI, 1.04-1.94]). Single-person households were also associated with a higher risk of dementia (AHR, 1.68 [95% CI, 1.05-2.70]) and Parkinson disease (AHR, 4.40 [95% CI, 1.48-13.09]), as well as a higher risk of CVD (AHR, 1.40 [95% CI, 1.00-1.96]), particularly myocardial infarction (AHR, 1.80 [95% CI, 1.16-2.80]). All-cause mortality and allograft failure rates were comparable between the 2 groups. LIMITATIONS: Retrospective study design, incompleteness of the NHIS database, and potential inaccuracies in the definition of single-person households. CONCLUSIONS: KTRs in single-person households have a higher risk of mental health disorders, dementia, Parkinson disease, and myocardial infarction after kidney transplantation. These findings highlight the need to incorporate comprehensive psychosocial assessments and targeted support into posttransplant care, particularly for socially isolated KTRs. PLAIN-LANGUAGE SUMMARY: People who live alone after kidney transplantation may face unique health challenges, but this topic has received little attention. We used a large national health insurance database in South Korea to study whether living alone is linked to mental health problems, brain diseases, and heart disease in kidney transplant recipients. We followed thousands of patients for several years and found that those living alone had a higher chance of developing depression, dementia, and heart attacks compared with those living with others. Living alone was also linked to a much higher risk of Parkinson disease. However, the risk of death and kidney allograft failure did not differ between the 2 groups. These findings suggest that transplant clinical care teams should pay closer attention to the social circumstances of patients living alone and provide additional support to help prevent these outcomes.",
+          "keyFindings": "KTRs in single-person households have a higher risk of mental health disorders, dementia, Parkinson disease, and myocardial infarction after kidney transplantation. These findings highlight the need to incorporate comprehensive psychosocial assessments and targeted support into posttransplant care, particularly for socially isolated KTRs. PLAIN-LANGUAGE",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "trasplante-43055123",
+          "title": "Biological Age Acceleration Predicts Graft Failure and Mortality in Kidney Transplant Recipients: Evidence From the Transplant Lines Study",
+          "journal": "Transplantation",
+          "authors": "Xiong J, Xu W, Daamen JS, Jonker J, et al.",
+          "year": 2026,
+          "doi": "10.1097/TP.0000000000005823",
+          "url": "https://doi.org/10.1097/TP.0000000000005823",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Chronological age is widely used in kidney transplantation but inadequately captures interindividual differences in physiological aging. Biological age, reflecting multisystem functional decline, may better identify vulnerability and long-term risk; however, its prognostic value in kidney transplant recipients (KTRs) remains insufficiently defined. METHODS: Clinically stable KTRs were recruited from the TransplantLines Study; biological age was estimated using phenotypic age, Klemera-Doubal Method Age, and Generalized Optimal Linear Differentiation biological age. Prognostic value for graft failure and all-cause mortality was evaluated using time-dependent integrated area under the curve (iAUC), multivariable Cox models, spline analyses, and optimal cutpoint selection. RESULTS: A total of 688 KTRs were included. The median age was 59.3 y (interquartile range [IQR], 47.9-68.2 y), and 62.6% were male. Over a median follow-up of 36 mo (IQR, 20-63 mo), 72 graft failures and 73 deaths occurred. Generalized Optimal Linear Differentiation biological age showed the strongest correlation with chronological age (r = 0.963) and the highest discriminative performance for graft failure (iAUC = 0.819) and mortality (iAUC = 0.861). Biological age acceleration, with a median of 4.4 y (IQR, 1.7-8.0 y), was significantly associated with graft failure (hazard ratio, 1.07; 95% confidence interval, 1.03-1.12) and patient survival (hazard ratio, 1.10; 95% confidence interval, 1.05-1.14) with each 1-y increase after multivariable adjustment. Spline analyses demonstrated graded dose-response relationships. Optimal biological age difference thresholds were 6.68 y for graft failure and 3.98 y for mortality (log-rank P < 0.0001). CONCLUSIONS: Biological age acceleration is strongly associated with graft failure and mortality, providing prognostic information beyond chronological age and supporting its potential role in individualized posttransplant risk stratification.",
+          "keyFindings": "Biological age acceleration is strongly associated with graft failure and mortality, providing prognostic information beyond chronological age and supporting its potential role in individualized posttransplant risk stratification.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hta-renal",
+      "name": "Hipertensión y Riñón",
+      "color": "#AD1457",
+      "articles": [
+        {
+          "id": "hta-renal-43084787",
+          "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum",
+          "journal": "New England Journal of Medicine",
+          "authors": "Bidel Z, Nazarzadeh M, Mihaylova B, Yang Q, et al.",
+          "year": 2026,
+          "doi": "10.1056/NEJMoa2607848",
+          "url": "https://doi.org/10.1056/NEJMoa2607848",
+          "evidenceLevel": "Meta-análisis",
+          "evidenceRank": 1,
+          "abstract": "BACKGROUND: Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear. METHODS: We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%). RESULTS: We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles. CONCLUSIONS: Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+          "keyFindings": "Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 90,
+            "label": "Alta",
+            "rationale": "Meta-análisis publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dialisis",
+      "name": "Terapia Renal Sustitutiva",
+      "color": "#0277BD",
+      "articles": [
+        {
+          "id": "dialisis-43137049",
+          "title": "The translation of interventional study findings for adults requiring maintenance dialysis into clinical practice guidelines: a systematic review",
+          "journal": "Journal of Nephrology",
+          "authors": "Hull KL, Adenwalla S, Cluley V, Gray L, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag093",
+          "url": "https://doi.org/10.1093/joneph/aajag093",
+          "evidenceLevel": "Revisión Sistemática",
+          "evidenceRank": 2,
+          "abstract": "BACKGROUND: This systematic review aimed to explore the factors influencing the utilisation of randomised controlled trial (RCT) data in nephrology guidelines. METHODS: The systematic review was registered prospectively on PROSPERO (CRD42021249460). Searches were completed in MEDLINE, Embase, CINAHL, and CENTRAL. Eligible studies were RCTs of adults requiring maintenance dialysis. The search strategy was limited by publication date: 01/01/2015-31/12/2018. The clinical guidelines of interest were NICE, UKKA, KDIGO, KDOQI, Asian Pacific Society of Nephrology Clinical Practice Guidelines, and ISPD. The guidelines were required to be published/updated after 01/01/2019 until 01/07/2024. Analysis explored the characteristics of the RCTs that predicted utilisation by the guidelines. Descriptive statistics are reported as frequencies with percentages and statistical testing included binomial logistic regression. RESULTS: Overall, 270 RCTs with 307 associated reports were eligible. None of the eligible RCTs reported a patient involvement statement. Twenty-four (8.9%) RCTs were utilised in the guidelines through 26 (8.5%) published reports. Only two (8.3%) of the RCTs included in the guidelines were focussed on peritoneal dialysis. RCTs included in the clinical guidelines were 8.5 times more likely to have clinical effectiveness as their primary purpose and 3.4 times more likely to originate from North America. For each additional year of follow-up, the odds of a report being utilised in the clinical guidelines were 1.6 times higher. CONCLUSION: Many nephrology RCTs are not utilised in the guidelines. Research conducted in North America is more likely to be adopted. There is an absence of documented patient involvement in study design and conduct. The peritoneal dialysis population is poorly represented in the guidelines.",
+          "keyFindings": "Many nephrology RCTs are not utilised in the guidelines. Research conducted in North America is more likely to be adopted. There is an absence of documented patient involvement in study design and conduct. The peritoneal dialysis population is poorly represented in the guidelines.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 55,
+            "label": "Moderada",
+            "rationale": "Revisión sistemática en Journal of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "dialisis-42749052",
+          "title": "A randomized cross-over trial of pre- and post-filter hemodiafiltration modalities in children on maintenance dialysis - effects on solute removal and blood pressure",
+          "journal": "Kidney International",
+          "authors": "Agbas A, Canpolat N, Ranchin B, Schmitt CP, et al.",
+          "year": 2026,
+          "doi": "10.1016/j.kint.2026.07.032",
+          "url": "https://doi.org/10.1016/j.kint.2026.07.032",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "INTRODUCTION: Children on post-filter hemodiafiltration (post-HDF) have reduced cardiovascular damage and improved growth compared to conventional hemodialysis. High convection volumes in post-HDF are associated with improved outcomes. Even higher convection volumes can be reached with pre-filter HDF (pre-HDF). However, data are limited. Here, we compare the effect of pre- vs post-HDF on solute removal, inflammation, nutrition markers and blood pressure in a randomized, multicenter cross-over trial. METHODS: After a four-week wash-out period in post-HDF, 24 children on maintenance dialysis were randomized either to four-weeks pre- then four-weeks post-HDF, or vice-versa, keeping all other dialysis related parameters constant. The primary outcome measure was reduction in α1-microglobulin, a large-middle molecular weight (MW) uremic retention solute. RESULTS: Twenty-one patients completed the study. The median age was 15.1 years, with 15 (71%) girls. Median convection volumes were 36.2 (interquartile range 32; 40) vs 14.3 (12.9; 15.8) l/m2 body surface area per session in pre-HDF and post-HDF respectively. Pre-dialysis α1-microglobulin [median difference -17.0 mg/l (95% confidence interval (CI) -27.0; -3.5)], ß2-microglobulin [-5.19 mg/l (95% CI -9.34; -1.76)] and myoglobin [-76.0 ng/ml (95% CI-100; -44.5)] concentrations were significantly lower, and reduction ratios (RR) were significantly higher in pre-HDF compared with post-HDF. Interleukin-10, tumor necrosis factor-α and high sensitivity C-reactive protein were significantly lower in pre-HDF. Pre-HDF achieved significantly higher RRs of total indoxyl sulfate and p-cresyl sulfate. The RR for small MW solutes, Kt/V and serum albumin did not differ meaningfully between modalities. Diastolic blood pressure was significantly higher in pre-HDF, correlating with higher replacement volume and higher post-dialysis serum sodium concentration. CONCLUSIONS: Pre-HDF achieves superior removal of middle and larger-middle MW uremic retention solutes and was associated with a more favorable inflammatory profile, without compromising small MW retention solute removal or albumin levels, compared to post-HDF. Pre-HDF may be associated with higher blood pressure in a sub-set of patients, potentially due to greater sodium load from higher replacement volumes. TRIAL REGISTRATION: Registered at ClinicalTrials.gov with study number NCT04210154.",
+          "keyFindings": "Pre-HDF achieves superior removal of middle and larger-middle MW uremic retention solutes and was associated with a more favorable inflammatory profile, without compromising small MW retention solute removal or albumin levels, compared to post-HDF. Pre-HDF may be associated with higher blood pressure in a sub-set of patients, potentially due to greater sodium load from higher replacement volumes. TRIAL",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 72,
+            "label": "Alta",
+            "rationale": "RCT publicado en Kidney International con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
+        {
+          "id": "dialisis-42319856",
+          "title": "Comparing Catheters with Fistulas in Older Patients Starting Hemodialysis: A Pilot Randomized Controlled Trial",
+          "journal": "Journal of the American Society of Nephrology",
+          "authors": "Quinn RR, Oliver MJ, Wald R, Hiremath S, et al.",
+          "year": 2026,
+          "doi": "10.1681/ASN.0000001160",
+          "url": "https://doi.org/10.1681/ASN.0000001160",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "KEY POINTS: We assessed the feasibility of randomizing hemodialysis patients to an attempt at creating an arteriovenous fistulas with central venous catheters for vascular access. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients had strong preferences regarding choice of vascular access, reinforcing the central importance of shared decision making. BACKGROUND: Fistulas are the preferred form of vascular access and historically have been recommended by guidelines because they were associated with improved clinical outcomes and costs. However, there has never been a randomized comparison of catheters with fistulas, and the evidence on which recommendations were based is observational with potential for bias. METHODS: A pilot randomized controlled trial was conducted in 12 hemodialysis centers in Canada and Australia. Patients aged 55 years and older who started hemodialysis using a tunneled or nontunneled central venous catheter for vascular access were randomized to an attempt at fistula creation or continued use of a tunneled central venous hemodialysis catheter. The primary outcome was feasibility, as measured by the proportion of eligible patients who consented to randomization and the proportion of patients randomized to the fistula group who underwent fistula placement within 90 days. Secondary outcomes included invasive access-related procedures, hospitalizations, access-related infections, tissue plasminogen activator usage, and death. RESULTS: A total of 1287 patients were screened, and 67 patients underwent randomization. A total of 25% of eligible patients agreed to randomization, and 71% randomized to the fistula arm underwent fistula placement within 90 days. The most common reason patients declined to participate in the trial was that they preferred to continue to dialyze with their catheter. Patients randomized to fistulas had nominally more access-related interventions, hospitalizations, and bacteremia (most of which were catheter related) while the catheter group experienced greater reliance on thrombolytic therapy. CONCLUSIONS: Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION NUMBER: ClinicalTrials.gov, NCT02675569 .",
+          "keyFindings": "Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 64,
+            "label": "Moderada",
+            "rationale": "RCT en Journal of the American Society of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "dialisis-42240452",
+          "title": "Ultrafiltration and Sodium Removal in Steady Concentration Peritoneal Dialysis: A Prospective, Multicenter, Randomized, Crossover Study",
+          "journal": "Journal of the American Society of Nephrology",
+          "authors": "Wilkie M, Heimbürger O, de Leon C, Carlsson O, et al.",
+          "year": 2026,
+          "doi": "10.1681/ASN.0000001152",
+          "url": "https://doi.org/10.1681/ASN.0000001152",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "KEY POINTS: The study assessed the efficacy and safety of steady concentration peritoneal dialysis using the Carry Life UF system in the home setting over 4 weeks. Treatment with the Carry Life UF system resulted in higher ultrafiltration volume, sodium removal, and glucose ultrafiltration efficiency compared with a 2.5% dextrose control exchange. The use of Carry Life UF in the home setting was well tolerated and safe, with no unexpected adverse events. BACKGROUND: Steady concentration peritoneal dialysis (PD) is a novel therapy for improved fluid management. We compared the efficacy and safety of steady concentration PD using the Carry Life UF system with a standard 2.5% dextrose continuous ambulatory peritoneal dialysis (CAPD) exchange in the home setting. METHODS: This is a prospective, multicenter, randomized, crossover study of adult patients on CAPD using 2-4 exchanges per day, with at least one daily 2.5% dextrose exchange. The home phase lasted 4 weeks for each study arm. During the Carry Life UF arm, one daily 2.5% dextrose exchange was replaced with a Carry Life UF treatment 3 days/wk (1.5% dextrose solution for PD fill, 11 or 15 g/h glucose dose) and a 1.5% dextrose exchange 4 days/wk. The primary outcome was difference in ultrafiltration (UF) volume with 5-hour Carry Life UF treatment versus 5-hour 2.5% dextrose exchange (control). Secondary outcomes included adverse events, peritoneal sodium removal, and glucose UF efficiency. RESULTS: A total of 19 participants (mean [SD] age 56 [15] years, six women, seven with diabetes) completed the study. Peritoneal solute transfer rate categories were fast four, average 12, and slow three. The UF volume primary outcome was met as Carry Life UF was superior to control in a prespecified superiority margin of 250 ml, mean increase 381 ml, 95% confidence interval (CI, 285 to 477). For the Carry Life UF total group (11 and 15 g/h cohorts analyzed together), mean (SD) UF volume was 513 (251) versus 132 (172) ml for the control. The secondary outcome peritoneal sodium removal was greater with Carry Life UF versus control (mean increase 43 mmol/exchange, 95% CI, 32 to 54). The secondary outcome glucose UF efficiency (UF volume in relation to glucose absorption) was enhanced with Carry Life UF versus control (mean increase 6.4 ml/g, 95% CI, 3.7 to 9.1). Two serious adverse events (peritonitis) occurred in the home phase, one episode in each study arm. CONCLUSIONS: This 4-week home study of steady concentration PD using the Carry Life UF system demonstrated efficacy and safety. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION NUMBER: NCT05874804 .",
+          "keyFindings": "This 4-week home study of steady concentration PD using the Carry Life UF system demonstrated efficacy and safety. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 72,
+            "label": "Alta",
+            "rationale": "RCT publicado en Journal of the American Society of Nephrology con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
+        {
+          "id": "dialisis-42096518",
+          "title": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Lu J, Zhou Y, Pang S, Lai R, et al.",
+          "year": 2026,
+          "doi": "10.1093/ndt/gfag105",
+          "url": "https://doi.org/10.1093/ndt/gfag105",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake. METHODS: Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their final dialysis modality was decided or 6 months after enrollment. The primary study outcome was change in PD choice. RESULTS: A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95% CI: 1.19-3.50, P = .010], prior knowledge of KRT (OR = 2.09, 95% CI: 1.12-3.89, P = .021) and higher education level (OR = 3.11, 95% CI: 1.18-8.16, P = .021, ref: illiterate/primary school) were independent determinants associated with an increased likelihood of PD choice. There was no significant difference in the assessment results of self-care PD ability between patients who chose PD and those who selected hemodialysis. CONCLUSIONS: Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "keyFindings": "Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 60,
+            "label": "Moderada",
+            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "dialisis-42767323",
+          "title": "Self-Reported Versus Performance-Based Measures of Physical Function and Mortality Among Patients With Kidney Failure: A Cohort Analysis of the CONVINCE Trial",
+          "journal": "American Journal of Kidney Diseases",
+          "authors": "Brinker AY, Fischer FH, Strippoli GFM, Cromm K, et al.",
+          "year": 2026,
+          "doi": "10.1053/j.ajkd.2026.06.011",
+          "url": "https://doi.org/10.1053/j.ajkd.2026.06.011",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "RATIONALE & OBJECTIVE: Physical function (PF) measures derived from patient-reported outcomes (PRO) are simpler to obtain than performance-based outcomes (PerfO), but their relative prognostic value remains unclear. This study compared the associations of these measures with all-cause mortality in patients with kidney failure enrolled in the CONVINCE trial. STUDY DESIGN: Observational multicenter cohort study. SETTING & PARTICIPANTS: Adult patients with kidney failure undergoing high-dose hemodiafiltration or high-flux hemodialysis enrolled in the CONVINCE trial between November 2018 and April 2021. PREDICTORS: Baseline PF scores derived from (1) PRO: the 4-item Patient-Reported Outcomes Measurement Information System (PROMIS) PF short form (PROMIS-PF4a), (2) PerfO: the Physical Performance Test (PPT), and (3) composite PF scores integrating both assessment types. The different PF metrics were standardized to permit comparisons on a common scale. OUTCOME: All-cause mortality over a median follow-up of 30 months. ANALYTICAL APPROACH: Unadjusted and multivariable Cox proportional hazards regression models fitted for each PF predictor. Model discrimination was evaluated using Harrell's C index and time-dependent area under the curve. Restricted cubic splines assessed risk across the PF continuum. Kaplan-Meier curves were stratified according to predefined PROMIS-PF score cut points. RESULTS: Of 1,360 included patients (37.1% women; mean age 62.4 years), 266 patients (19.6%) died during the follow-up period. All 3 PF measures demonstrated statistically significant and comparable associations with mortality in both unadjusted and adjusted analyses. Adjusted hazard ratios per 1-point increase in PF score were 0.96 (95% CI, 0.95-0.98) for PROMIS-PF4a, 0.95 (95% CI, 0.94-0.97) for PPT, and 0.96 (95% CI, 0.94-0.97) for the composite score. Discriminative ability was modest but similar across measures (adjusted C index ≈ 0.71). Across all assessment types, severe PF impairment (T score < 30) was associated with substantially higher mortality risk. LIMITATIONS: Observational cohort analysis of a trial population; generalizability is limited to trial participants and to the examined PF tools. CONCLUSIONS: Physical function was strongly and independently associated with mortality in kidney failure. The patient-reported PROMIS-PF4a and the performance-based PPT demonstrated comparable associations with mortality. These findings support use of the brief PROMIS-PF instrument as a practical alternative to performance-based assessments for routine monitoring of PF in dialysis care.",
+          "keyFindings": "Physical function was strongly and independently associated with mortality in kidney failure. The patient-reported PROMIS-PF4a and the performance-based PPT demonstrated comparable associations with mortality. These findings support use of the brief PROMIS-PF instrument as a practical alternative to performance-based assessments for routine monitoring of PF in dialysis care.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 34,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "dialisis-42910441",
+          "title": "Self-management barriers in dialysis patients: a target for improving health outcomes",
+          "journal": "Journal of Nephrology",
+          "authors": "Driehuis E, Meuleman Y, Hobo SGD, Bonenkamp AA, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag191",
+          "url": "https://doi.org/10.1093/joneph/aajag191",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Adequate self-management behaviours may improve health outcomes, but dialysis patients often struggle to adopt and maintain these behaviours. Therefore, we aimed to 1) identify self-management barriers in dialysis patients, 2) assess their relation to patient characteristics, and 3) assess their effect on clinical and patient-reported outcomes. METHODS: We conducted a multicentre, longitudinal cohort study in adult incident dialysis patients who filled in the Self-Management Screening questionnaire. Descriptive analyses were performed to assess the extent of self-management barriers. The relation between patient characteristics and self-management barriers was determined using Spearman's rank correlation coefficient. The impact of self-management barriers on health outcomes was investigated using linear and Cox regression models. RESULTS: In 1518 dialysis patients, self-management barriers were common across a wide range of domains (eg self-efficacy, coping, and social support). Sex, age, educational level, cohabitation, dialysis modality, and comorbidity were associated with the extent of individual self-management barriers and the total number of barriers. Moreover, a higher number of self-management barriers was associated with poorer mental and physical health-related quality of life, and with a higher symptom number and burden at 6 and 12 months after dialysis initiation. CONCLUSIONS: Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
+          "keyFindings": "Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "dialisis-42687747",
+          "title": "Olfactory dysfunction in hemodialysis patients: baseline differences and longitudinal changes compared with healthy controls",
+          "journal": "Journal of Nephrology",
+          "authors": "Yıldırım S, Turgay G, Bal AZ, Tutal E, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag186",
+          "url": "https://doi.org/10.1093/joneph/aajag186",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Olfactory dysfunction is increasingly recognized in patients with chronic kidney disease, particularly among those receiving maintenance hemodialysis (HD). Despite its potential clinical relevance for nutrition and quality of life, longitudinal data on olfactory function in HD patients remain limited. METHODS: This prospective observational study included 100 patients undergoing maintenance HD and 52 healthy controls. Olfactory function was assessed using the identification component of the Sniffin' Sticks Test and expressed as the percentage of correctly identified odors. Sixty HD patients underwent repeat olfactory testing after approximately one year. Multivariable regression models were used to evaluate clinical and biochemical factors associated with baseline olfactory function and its longitudinal change. RESULTS: Baseline olfactory identification scores were significantly lower in HD patients compared with controls (60.6% vs 76.1%, P < .001). Overall, 91% of HD patients exhibited olfactory dysfunction, including 74% with hyposmia and 17% with anosmia. Higher global cognitive function scores (β = .42, P = .001) and higher serum albumin levels (β = .29, P = .015) were independently associated with better baseline olfactory performance. Baseline olfactory performance independently predicted longitudinal change (β = .012, P = .006), whereas dialysis adequacy (Kt/V) was not associated with olfactory outcomes. CONCLUSIONS: Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
+          "keyFindings": "Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "dialisis-42558021",
+          "title": "Use of a sampler to collect spent dialysate in hemodialysis: a technical note",
+          "journal": "Journal of Nephrology",
+          "authors": "Torreggiani M, Abdulrub R, Rutigliano AG, Piccoli GB",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag217",
+          "url": "https://doi.org/10.1093/joneph/aajag217",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Precise quantification of dialysis efficiency requires assessment of solute mass transfer through analysis of spent dialysate. Total dialysate collection is impractical and difficult to implement in routine practice, while partial dialysate collection methods remain insufficiently validated. We evaluated the reliability of the Theraflux® sampler, a standalone device designed to automatically collect 1% of spent dialysate during hemodialysis sessions. METHODS: This observational study was conducted in a French dialysis center between November 2021 and February 2022. Twenty chronic dialysis patients were initially enrolled; 16 patients undergoing hemodiafiltration were included in the final analysis. A total of 126 dialysis sessions were analyzed. The total dialysate volume estimated by the Theraflux® sampler was compared with the volume calculated by the dialysis machine. Agreement between measurements was assessed using repeated-measures Bland-Altman analysis. RESULTS: The median difference between dialysis machine-calculated dialysate volume and sampler-reported volume was 8.3 L (Interquartile range [IQR] 4.3-14.8), corresponding to a median discrepancy of 7.4% (IQR 4.5-11.6%). The sampler collected a median of 1.02% (IQR 1.00-1.07%) of total dialysate according to dialysis machine calculations and 0.96% (IQR 0.96-0.97%) according to sampler-derived values. Twelve sessions (9.4%) were identified as outliers. Excluding outliers improved agreement without reducing the average bias. CONCLUSIONS: The Theraflux® sampler demonstrated satisfactory reliability for partial spent dialysate collection during hemodiafiltration sessions. Its automated sampling system substantially reduces the logistical burden associated with total dialysate collection and may facilitate future studies assessing toxin mass transfer and albumin loss in routine clinical practice.",
+          "keyFindings": "The Theraflux® sampler demonstrated satisfactory reliability for partial spent dialysate collection during hemodiafiltration sessions. Its automated sampling system substantially reduces the logistical burden associated with total dialysate collection and may facilitate future studies assessing toxin mass transfer and albumin loss in routine clinical practice.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 38,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "dialisis-42687781",
+          "title": "Associations between physical activity levels and self-perceived quality of life and well-being in hemodialysis patients and their informal caregivers: a multicenter cross-sectional study",
+          "journal": "Journal of Nephrology",
+          "authors": "Κougioumtzidou O, Michou V, Intzevidou E, Lamprou V, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag180",
+          "url": "https://doi.org/10.1093/joneph/aajag180",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: This study aimed to investigate the associations between the physical activity of hemodialysis (HD) patients and their informal caregivers and measures of their well-being and quality of life (QoL). METHODS: This multi-center cross-sectional study included one hundred and four HD patient- informal caregiver pairs [HD patients: 76 males (73.1%) vs. Caregivers: 32 males (30.8%)], who completed a form collecting demographic and clinical information, followed by five self-reported questionnaires: 1) The International Physical Activity Questionnaire (IPAQ) short form, 2) the Center for Epidemiological Studies Depression Scale (CES-D), 3) the Generalized Anxiety Disorder Scale (GAD-7), 4) the Fatigue Assessment Scale (FAS) and 5) the 36-Item Short Form Survey Instrument-2nd version (SF-36v2). Additionally, caregivers were also asked to complete the Zarit Burden Interview (ZBI). RESULTS: HD patients had a mean IPAQ score of 856.4 MET-min/week (moderate activity). Their mean questionnaire scores were: CES-D 14.5 ± 9.0, GAD-7 5.1 ± 5.4, FAS 24.0 ± 8.0, physical component summary 41.0 ± 10.7, and mental component summary 47.7 ± 9.7. Notably, 38.5% of patients exhibited depressive symptomatology and 55.8% reported fatigue. Informal caregivers had a mean IPAQ score of 1564 MET-min/week (moderate activity) and the following mean scores: CES-D 13.7 ± 8.2, GAD-7 4.7 ± 4.7, FAS 20.4 ± 6.8, ZBI 22.2 ± 15.6, physical component summary 52.3 ± 9.7, and mental component summary 48.7 ± 8.3. Among informal caregivers, 36.5% showed depressive symptoms and 38.0% reported fatigue. CONCLUSIONS: The study demonstrated the significance of integrating physical activity and exercise into the daily routines of HD patients and their informal caregivers. More active individuals reported experiencing less fatigue, greater vitality, and improved overall physical health.",
+          "keyFindings": "The study demonstrated the significance of integrating physical activity and exercise into the daily routines of HD patients and their informal caregivers. More active individuals reported experiencing less fatigue, greater vitality, and improved overall physical health.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nefrolitiasis",
+      "name": "Nefrolitiasis y Uropatías",
+      "color": "#E65100",
+      "articles": [
+        {
+          "id": "nefrolitiasis-42096532",
+          "title": "Lanthanum carbonate does not reduce urinary oxalate excretion in hyperoxaluric kidney stone formers",
+          "journal": "Nephrology Dialysis Transplantation",
+          "authors": "Van de Perre E, Tielemans C, De Clerck D, Pozdzik A, et al.",
+          "year": 2026,
+          "doi": "10.1093/ndt/gfag103",
+          "url": "https://doi.org/10.1093/ndt/gfag103",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND AND HYPOTHESIS: Hyperoxaluria is an important risk factor for kidney stone formation. Currently available treatment options for idiopathic hyperoxaluria have limited efficacy and are difficult to maintain in the long-term. Preclinical data suggested that lanthanum carbonate (LaCa) might efficiently bind oxalate. In this multicenter, open-label, dose-response study, we assessed the efficacy and safety of LaCa in the reduction of urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. METHODS: Stone formers with urinary oxalate excretion >45 mg/24 h were treated with LaCa at a dose of 750 mg daily during a first 14-day treatment period, followed by a second 14-day treatment period with 1500 mg LaCa daily. The study was powered for the primary efficacy endpoint of detecting a ≥20% urinary oxalate excretion reduction after the first treatment period (AFTP). Secondary endpoints were the incremental reduction of urinary oxalate excretion with LaCa dose increase to 1500 mg during the second treatment period and the effect on serum phosphate and urinary phosphate excretion. RESULTS: Forty-four patients started the study, 42 completed the 2 months follow-up. LaCa treatment with both the 750 and 1500 mg dose had no effect on urinary oxalate excretion [52.0 mg/24 h at baseline (BL), 49.1 mg/24 h AFTP (P = .25), and 52.6 mg/24 h after second treatment period (ASTP; P = .01 compared to AFTP, P = .86 compared to BL)]. Urinary phosphate/creatinine ratio and fractional excretion (FE) of phosphate decreased significantly after treatment with 1500 mg LaCa (17.1 mmol/g at BL, 15.2 mmol/g ASTP, P = .003 for urinary phosphate/creatinine ratio and 16.6% at BL, 14.7% ASTP, P = .002 for FE phosphate), while LaCa had no effect on serum phosphate (0.97 mmol/l at BL, 0.95 mmol/l ASTP, P = .29). CONCLUSION: Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "keyFindings": "Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 60,
+            "label": "Moderada",
+            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nefro-genetica",
+      "name": "Nefropatías Hereditarias y Genéticas",
+      "color": "#37474F",
+      "articles": [
+        {
+          "id": "nefro-genetica-42833571",
+          "title": "Evolution of Stakeholder Involvement and Scope of Research Priority-Setting Studies in Kidney Disease: A Systematic Review",
+          "journal": "American Journal of Kidney Diseases",
+          "authors": "Coghlan D, Jauré A, Craig JC, Jesudason S, et al.",
+          "year": 2026,
+          "doi": "10.1053/j.ajkd.2026.06.016",
+          "url": "https://doi.org/10.1053/j.ajkd.2026.06.016",
+          "evidenceLevel": "Revisión Sistemática",
+          "evidenceRank": 2,
+          "abstract": "RATIONALE & OBJECTIVE: Kidney research that explicitly includes patient and caregiver perspectives has been identified as a priority. This study assessed the evolution of research studies on priority-setting in kidney disease, including the clinical scope of priorities and the extent of stakeholder involvement. STUDY DESIGN: Systematic review. SETTING & PARTICIPANTS: Studies conducted to identify research priorities in kidney disease that elicited the perspectives of patients, caregivers, researchers, clinicians, or policymakers. SELECTION CRITERIA FOR STUDIES: Medline, EMBASE, PsycINFO, and CINAHL were searched from database inception to January 20, 2025. DATA EXTRACTION: Full texts assessed independently by 2 reviewers. ANALYTICAL APPROACH: Descriptive synthesis. RESULTS: Thirty-four studies involving more than 3,609 stakeholders (1,976 clinicians, 768 patients, 114 caregivers, 232 researchers, and 63 policymakers) were included. Eight studies were multinational, with the remaining conducted in 5 countries (all high income). Almost all were published since 2000, with over half since 2015. Explicit patient and caregiver involvement increased from 25% (4 of 16) before 2015 to 89% (16 of 18) in 2015 or later, with a priority-setting framework explicitly used in 38% (6 of 16) of studies before 2015, and 50% (9 of 18) of studies in 2015 or later. Reporting Guideline for Priority Setting of Health Research (REPRISE) checklist reporting showed some increase in domain-level reporting over time with substantial gaps remaining (overall around 30%). Temporal trends demonstrated a broadening of research priorities from a common singular focus on medical treatments toward inclusion of domains such as psychosocial and educational supports, health services, and equitable access to care across the spectrum of chronic kidney disease. LIMITATIONS: Restricted to peer-reviewed, English-language publications. CONCLUSIONS: Research priority-setting studies in kidney disease are becoming more common, are increasingly including patients/caregivers, and have become broader in scope over time. However, significant gaps remain related to studies in low- and middle-income settings, the consistent inclusion of end-users of research, and the completeness of reporting. PLAIN-LANGUAGE SUMMARY: This review looked at studies of research priority setting in kidney disease over the past 25 years. It found 34 studies involving more than 3,609 stakeholders (patients, caregivers, clinicians, researchers, and policymakers). All were done in high-income countries. Patient and caregiver involvement in deciding priority research topics has increased, the scope has broadened beyond medical treatments to include education, psychosocial support, health services, and equitable access to care, and there are fewer gaps in the reporting of how the studies were done. However, the high-priority kidney research topics in low- and middle- income countries remain uncertain. Also, many studies still do not engage the end-users of research, patients and caregivers, and many lack clarity regarding their study design and reporting.",
+          "keyFindings": "Research priority-setting studies in kidney disease are becoming more common, are increasingly including patients/caregivers, and have become broader in scope over time. However, significant gaps remain related to studies in low- and middle-income settings, the consistent inclusion of end-users of research, and the completeness of reporting. PLAIN-LANGUAGE",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 59,
+            "label": "Moderada",
+            "rationale": "Revisión sistemática en American Journal of Kidney Diseases — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        }
+      ]
+    }
+  ]
+}
