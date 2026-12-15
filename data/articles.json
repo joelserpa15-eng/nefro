@@ -1,12 +1,12 @@
 {
-  "week": "2026-W49",
-  "weekLabel": "7 – 13 de diciembre, 2026",
-  "lastUpdated": "2026-12-07T20:38:15Z",
+  "week": "2026-W50",
+  "weekLabel": "14 – 20 de diciembre, 2026",
+  "lastUpdated": "2026-12-15T03:22:22Z",
   "stats": {
-    "total": 28,
+    "total": 31,
     "metaAnalysis": 2,
     "systematicReview": 3,
-    "rct": 11
+    "rct": 12
   },
   "subspecialties": [
     {
@@ -14,6 +14,25 @@
       "name": "Enfermedad Renal Crónica",
       "color": "#1565C0",
       "articles": [
+        {
+          "id": "erca-43147956",
+          "title": "Discontinuation of Renin-Angiotensin System Inhibitors and Clinical Outcomes: A Systematic Review and Meta-Analysis of Randomized Controlled Trial",
+          "journal": "American Journal of Nephrology",
+          "authors": "Suzuki T, Nishiwaki H, Abe Y, Watanabe Y, et al.",
+          "year": 2026,
+          "doi": "10.1159/000549804",
+          "url": "https://doi.org/10.1159/000549804",
+          "evidenceLevel": "Meta-análisis",
+          "evidenceRank": 1,
+          "abstract": "INTRODUCTION: Renin-angiotensin system inhibitors (RASi) are critical for cardiovascular diseases (CVD), but adverse effects sometimes lead to discontinuation, raising concerns about impacts on major outcomes. Although the observational studies have suggested continuation or restarting of RASi, the evidence from randomized controlled trials (RCTs) and systematic reviews based on RCTs are not sufficient. METHOD: We performed a systematic review and meta-analysis including only RCTs. We searched MEDLINE, EMBASE, CENTRAL, ClinicalTrials.gov, and EU Clinical Trials Register for the full text review analysis. Primary outcomes included all-cause death and CVD events. Risk of bias was assessed using version 2 of the Cochrane Risk of bias tool (RoB2), and the certainty of evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation approach. RESULTS: Among the seven included RCTs (n = 928), three studies (n = 745) reported all-cause mortality and two studies (n = 697) reported CVD events. The meta-analysis did not show difference in all-cause mortality between intervention and control groups (RR 0.95, 95% CI: 0.54 to 1.65, I2 = 0%) and CVD events (RR 1.22, 95% CI: 1.00 to 1.50, I2 = 0%) between intervention and control groups. The certainty of evidence was rated as very low for both outcomes due to RoB, imprecision, and clinical heterogeneity. CONCLUSION: In this systematic review and meta-analysis, there might not be deference in the risk of all-cause mortality or CVD events following RASi discontinuation compared with continuation. The number of enrolled studies was limited, and the certainty of evidence was very low, thus our results should be interpreted carefully.",
+          "keyFindings": "In this systematic review and meta-analysis, there might not be deference in the risk of all-cause mortality or CVD events following RASi discontinuation compared with continuation. The number of enrolled studies was limited, and the certainty of evidence was very low, thus our results should be interpreted carefully.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 75,
+            "label": "Alta",
+            "rationale": "Meta-análisis publicado en American Journal of Nephrology con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
         {
           "id": "erca-42561164",
           "title": "Galectin-3 in cardiorenal syndrome: a systematic review and meta-analysis",
@@ -50,6 +69,25 @@
             "score": 55,
             "label": "Moderada",
             "rationale": "Revisión sistemática en Journal of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+          }
+        },
+        {
+          "id": "erca-42911185",
+          "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+          "journal": "New England Journal of Medicine",
+          "authors": "Rizk DV, Barratt J, Suzuki Y, Zhang H, et al.",
+          "year": 2026,
+          "doi": "10.1056/NEJMoa2609127",
+          "url": "https://doi.org/10.1056/NEJMoa2609127",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Sibeprenlimab, a humanized monoclonal antibody, selectively inhibits the cytokine A proliferation-inducing ligand (APRIL), a key driver of IgA nephropathy. Preliminary trial results with regard to the primary end point of the 24-hour urinary protein-to-creatinine ratio at 9 months after treatment as compared with baseline have been reported, but secondary end points, including outcomes regarding estimated glomerular filtration rate (eGFR), have not. METHODS: We randomly assigned adults with IgA nephropathy to receive subcutaneous sibeprenlimab (at a dose of 400 mg) or placebo every 4 weeks. The key secondary end point was the annualized slope of the eGFR over 24 months. Other secondary end points included the change in eGFR from baseline to 24 months, a composite kidney end point of kidney-function decline or kidney failure, and pharmacodynamic and safety end points. RESULTS: A total of 510 patients underwent randomization - 259 to receive sibeprenlimab and 251 to receive placebo. The annualized eGFR slope over 24 months was 0.3 ml per minute per 1.73 m2 of body-surface area per year (95% confidence interval [CI], -0.4 to 0.9) with sibeprenlimab and -4.2 ml per minute per 1.73 m2 per year (95% CI, -4.9 to -3.6) with placebo (between-group difference, 4.5 ml per minute per 1.73 m2 per year; 95% CI, 3.6 to 5.4; P<0.001). The least-squares mean treatment difference for the change in eGFR from baseline to 24 months was 9.2 ml per minute per 1.73 m2 (95% CI, 7.1 to 11.4; P<0.001). A composite kidney end-point event occurred in 1 patient (0.4%) in the sibeprenlimab group and in 28 patients (11.2%) in the placebo group (adjusted difference, -10.8%; hazard ratio, 0.029; 95% CI, 0.004 to 0.214; P<0.001). Adverse events occurred in 235 patients (90.7%) in the sibeprenlimab group and 226 patients (90.0%) in the placebo group; serious adverse events occurred in 21 patients (8.1%) and 32 patients (12.7%), respectively; and serious infections in 5 patients (1.9%) and 10 patients (4.0%). No deaths were reported. CONCLUSIONS: Among patients with IgA nephropathy, treatment with sibeprenlimab stabilized the eGFR slope over 24 months, a finding consistent with a reduced risk of kidney-function decline. (Funded by Otsuka Pharmaceutical Development and Commercialization; VISIONARY ClinicalTrials.gov number, NCT05248646.).",
+          "keyFindings": "Among patients with IgA nephropathy, treatment with sibeprenlimab stabilized the eGFR slope over 24 months, a finding consistent with a reduced risk of kidney-function decline. (Funded by Otsuka Pharmaceutical Development and Commercialization; VISIONARY ClinicalTrials.gov number, NCT05248646.).",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 83,
+            "label": "Alta",
+            "rationale": "RCT publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
           }
         },
         {
@@ -146,6 +184,25 @@
             "label": "Baja",
             "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
+        },
+        {
+          "id": "erca-43147948",
+          "title": "Efficacy and Safety of Finerenone in Patients with Idiopathic Membranous Nephropathy: A Multicentre, Prospective-Retrospective Real-World Study",
+          "journal": "American Journal of Nephrology",
+          "authors": "Li JY, Zhu YL, Zhang JP, Lu JM, et al.",
+          "year": 2026,
+          "doi": "10.1159/000550311",
+          "url": "https://doi.org/10.1159/000550311",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "INTRODUCTION: The efficacy and safety of finerenone in patients with idiopathic membranous nephropathy (IMN) remain unclear, especially given the need for additional supportive therapeutic options. METHODS: This prospective-retrospective, multicentre, observational real-world study evaluated the efficacy and safety of finerenone in IMN patients with proteinuria ≥1 g/24 h. The primary outcome was the percentage change in proteinuria from baseline to 6 months with finerenone treatment. Secondary outcomes included the stratified reduction in proteinuria, and changes in estimated glomerular filtration rate (eGFR), serum albumin (ALB), and total cholesterol (TCHO). Safety assessment focused on serum potassium. Data were primarily analysed using linear mixed-effects models. RESULTS: Among 112 IMN patients treated with finerenone, 79 were ultimately analysed. All of them received tolerated doses of ACEIs or ARBs, and 53.2% (42/79) were treated with immunosuppressive therapy. The median baseline proteinuria was 3,212.5 mg/24 h (IQR 1,977.0-7,113.6). After 6 months of finerenone treatment, the geometric mean reduction in proteinuria was -58.5% (95% CI: -67.7 to -46.6; p < 0.001). The reduction was significantly greater in patients receiving immunosuppressive therapy than supportive treatment (-67.1% vs. -45.3%, p = 0.023). eGFR showed an initial decline but subsequently stabilized (-1.3 mL/min/1.73 m2, p = 0.226). Significant improvements were observed in ALB (4.6 g/L, p < 0.001) and TCHO (-0.8 mmol/L, p = 0.003). Although hyperkalaemia (>5 mmol/L) occurring in 5.1% of participants (4/79), no cases exceeded 5.5 mmol/L. CONCLUSION: In combination with ACEIs or ARBs, finerenone appeared to reduce proteinuria in IMN patients with or without immunosuppressive therapy. Serum potassium did not exceed 5.5 mmol/L in any cases.",
+          "keyFindings": "In combination with ACEIs or ARBs, finerenone appeared to reduce proteinuria in IMN patients with or without immunosuppressive therapy. Serum potassium did not exceed 5.5 mmol/L in any cases.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
         }
       ]
     },
@@ -210,6 +267,25 @@
             "label": "Baja",
             "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
+        },
+        {
+          "id": "aki-43147955",
+          "title": "Associations between Carvedilol Use and Outcomes in Critically Ill Patients with Acute Kidney Injury: A Multicenter Retrospective Cohort Study",
+          "journal": "American Journal of Nephrology",
+          "authors": "Meng Y, Zhang JW, Zhang YJ, Jiang ZL, et al.",
+          "year": 2026,
+          "doi": "10.1159/000550239",
+          "url": "https://doi.org/10.1159/000550239",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "INTRODUCTION: Acute kidney injury (AKI) is one of the leading causes of inhospital mortality in critically ill patients, with few treatment options other than supportive care. While preclinical studies suggest carvedilol may offer renal protection, its effect on outcomes in this population remains unclear. METHODS: This retrospective study included 26,230 adult patients with AKI from the MIMIC-IV database to evaluate outcomes associated with carvedilol use. The primary endpoint was 30-day all-cause mortality. Secondary endpoints included intensive care unit (ICU) and inhospital mortality, renal replacement therapy requirement, renal function recovery, and ICU/hospital length of stay. Additional outcomes assessed were the incidence of hyperkalemia, the need for vasopressors, and mortality at 90, 180, and 360 days. Multivariable Cox proportional hazards models and logistic regression were employed, along with propensity score matching and inverse probability of treatment weighting (IPTW) to ensure robustness. A separate cohort of 36,793 critically ill patients with AKI from the eICU Collaborative Research Database was analyzed for the external validation. RESULTS: Carvedilol intervention was associated with significantly lower 30-day mortality (adjusted HR: 0.53, 95% CI: 0.44-0.65; p < 0.001), ICU mortality (adjusted HR: 0.37, 95% CI: 0.26-0.50; p < 0.001), and inhospital mortality (adjusted HR: 0.42, 95% CI: 0.32-0.54; p < 0.001), with sustained benefits up to 360 days (adjusted HR: 0.71, 95% CI: 0.63-0.880; p < 0.001). These findings were supported by external validation in the eICU cohort, where carvedilol was independently associated with reduced ICU and inhospital mortality (adjusted HRs 0.52 and 0.64, respectively; both p < 0.001). Carvedilol-treated patients had higher rates of renal function recovery (adjusted OR: 1.29, 95% CI: 1.09-1.54; p < 0.001), shorter ICU stays (median 4.1 vs. 4.2 days, p = 0.012), and no increased risk of hyperkalemia (p > 0.05). CONCLUSION: In critically ill patients with AKI, carvedilol use was associated with improved short- and long-term survival, without an increased risk of hyperkalemia.",
+          "keyFindings": "In critically ill patients with AKI, carvedilol use was associated with improved short- and long-term survival, without an increased risk of hyperkalemia.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
         }
       ]
     },
@@ -244,6 +320,25 @@
       "name": "Nefropatía Diabética",
       "color": "#2E7D32",
       "articles": [
+        {
+          "id": "nefro-diabetica-43003106",
+          "title": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial",
+          "journal": "The Lancet",
+          "authors": "Bozkurt B, le Roux CW, Wharton S, Butt JH, et al.",
+          "year": 2026,
+          "doi": "10.1016/S0140-6736(26)02140-9",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02140-9",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: Survodutide, a glucagon receptor and GLP-1 receptor dual agonist, improved markers of cardiometabolic health in people with obesity, but cardiovascular safety for this new class remains to be established. METHODS: SYNCHRONIZE-CVOT was a global, phase 3, randomised, double-blind, parallel-group, placebo-controlled, multicentre, event-driven, cardiovascular safety trial conducted at 524 clinical sites in 34 countries. We included participants aged 18 years or older with a BMI of 27 kg/m2 or greater and established cardiovascular disease or at least two obesity complications or risk factors for cardiovascular disease; participants with chronic kidney disease were eligible if they also had a BMI of 30 kg/m2 or greater. Participants were randomly assigned by interactive response technology (1:1:1) to once-weekly subcutaneous survodutide (up-titrated to 3·6 mg or 6·0 mg) or placebo. The primary endpoint was a composite of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event (targeting 189 primary endpoint events). We assessed the non-inferiority of pooled survodutide compared with placebo with a margin of 1·65 for the upper limit of the two-sided 95% CI of the hazard ratio (HR). Efficacy and safety analyses included all randomly assigned participants who received at least one dose of survodutide or placebo. The primary analysis was performed according to the treatment-regimen estimand, which assessed treatment effects regardless of any early discontinuation of survodutide or placebo, temporary stop, the use of protocol-prohibited obesity medications, or a prolonged dose-escalation period. This completed trial is registered with ClinicalTrials.gov, NCT06077864. FINDINGS: From Nov 20, 2023, to Nov 8, 2024, we screened 7753 participants, of whom 5530 (71·3%) participants were recruited and randomly assigned to treatment. 23 (0·4%) participants were not treated; 1836 (33·3%) of 5507 participants received survodutide 3·6 mg, 1835 (33·3%) received 6·0 mg, and 1836 (33·3%) received placebo; 2194 (39·8%) were female, 3313 (60·2%) were male, and 4332 (78·7%) were White. Median time in study was 22·0 months (IQR 20·1-23·7). 1029 (56·0%) in the survodutide 3·6 mg group, 1039 (56·6%) in the survodutide 6·0 mg group, and 1083 (59·0%) in the placebo group remained on treatment until study closeout. The primary endpoint occurred in 136 (3·7%) of 3671 participants in the survodutide group and in 76 (4·1%) 1836 participants in the placebo group (HR 0·89 [95% CI 0·67-1·18; p<0·0001 for non-inferiority). Adverse events occurred in 1708 (93·0%) of 1836 participants with survodutide 3·6 mg, 1708 (93·1%) of 1835 with survodutide 6·0 mg, and 1571 (85·6%) of 1836 with placebo. Gastrointestinal adverse events were more frequent with survodutide than in the placebo group (nausea occurred in 882 [48·0%] of 1836 participants in the 3·6 mg group and 900 [49·0%] of 1835 in the 6·0 mg group vs 223 [12·1%] of 1836 in the placebo group, and vomiting occurred in 582 [31·7%] participants in the 3·6 mg group and 623 [34·0%] in the 6·0 mg group vs 89 [4·8%] in the placebo group). Gastrointestinal adverse events leading to treatment discontinuations occurred in 354 (19·3%) participants in the survodutide 3·6 mg group, 381 (20·8%) in the survodutide 6·0 mg, and 34 (1·9%) in the placebo group. Serious adverse events occurred at similar rates across treatment groups (413 [22·5%] in the survodutide 3·6 mg group, 381 [20·8%] in the survodutide 6·0 mg, and 439 [23·9%] in the placebo group). Fatal adverse events were similar across treatment groups (16 [0·9%] in the survodutide 3·6 mg group, 16 [0·9%] in the survodutide 6·0 mg, and 11 [0·6%] in the placebo group) and were primarily due to cardiac disorders (six [0·3%] in the survodutide 3·6 mg group, seven [0·4%] in the survodutide 6·0 mg, and six [0·3%] in the placebo group). INTERPRETATION: In participants with obesity with established cardiovascular disease or chronic kidney disease or at increased risk of cardiovascular disease, survodutide was not associated with increased risk for the primary composite endpoint of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event compared with placebo. This cardiovascular safety trial provides clinicians with reassuring data that treatment with survodutide, a novel glucagon receptor-GLP-1 receptor dual agonist, is not associated with increased cardiovascular risk. FUNDING: Boehringer Ingelheim.",
+          "keyFindings": "In participants with obesity with established cardiovascular disease or chronic kidney disease or at increased risk of cardiovascular disease, survodutide was not associated with increased risk for the primary composite endpoint of death from cardiovascular causes, non-fatal stroke, non-fatal myocardial infarction, ischaemia-related coronary revascularisation, or heart failure event compared with placebo. This cardiovascular safety trial provides clinicians with reassuring data that treatment wi",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 83,
+            "label": "Alta",
+            "rationale": "RCT publicado en The Lancet con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
         {
           "id": "nefro-diabetica-42648400",
           "title": "Improving the histologic classification of advanced diabetic nephropathy based on the Transformative Research in Diabetic Nephropathy (TRIDENT) findings",
@@ -330,32 +425,6 @@
       ]
     },
     {
-      "id": "hta-renal",
-      "name": "Hipertensión y Riñón",
-      "color": "#AD1457",
-      "articles": [
-        {
-          "id": "hta-renal-43084787",
-          "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum",
-          "journal": "New England Journal of Medicine",
-          "authors": "Bidel Z, Nazarzadeh M, Mihaylova B, Yang Q, et al.",
-          "year": 2026,
-          "doi": "10.1056/NEJMoa2607848",
-          "url": "https://doi.org/10.1056/NEJMoa2607848",
-          "evidenceLevel": "Meta-análisis",
-          "evidenceRank": 1,
-          "abstract": "BACKGROUND: Treatment for lowering blood pressure reduces the risk of cardiovascular events among persons at high risk. Whether this benefit extends to those at lower risk remains unclear. METHODS: We performed a meta-analysis of individual participant data from randomized trials comparing antihypertensive treatment (intervention) with placebo, an active comparator, or usual care (comparator). The primary outcome was the first occurrence of a major cardiovascular event (fatal or nonfatal stroke, fatal or nonfatal ischemic heart disease, or heart failure resulting in death or hospitalization; composite outcome). Safety was assessed in trials that compared antihypertensive treatment with placebo or usual care, according to three prespecified composite outcomes: cardiovascular or hemodynamic events (palpitations, bradycardia, or hypotension), adverse renal events, and neurovestibular or fall-associated events. Participants were grouped into deciles according to predicted 5-year risk of a major cardiovascular event (median, 12.3%; lowest decile, <4%; highest decile, >27%). RESULTS: We included data from 51 trials and 357,440 participants - 169,042 in the intervention group and 188,398 in the comparator group. Over a median follow-up of 4.2 years, a major cardiovascular event occurred in 19,202 participants (11.4%) in the intervention group and in 24,398 (13.0%) in the comparator group. The overall estimated hazard ratio for a major cardiovascular event per 5-mm Hg reduction in systolic blood pressure was 0.90 (95% confidence interval, 0.88 to 0.92), with no evidence of variation across deciles. The absolute reduction in the 5-year cumulative risk of a major cardiovascular event was greater in the highest decile than in the lowest decile (2.6 vs. 0.4 percentage points), and the number needed to treat to prevent one major cardiovascular event over 5 years was lower in the highest decile than in the lowest decile (38 vs. 255). The incidence of a cardiovascular or hemodynamic event was 12.0 per 1000 person-years in the intervention group and 6.5 per 1000 person-years in the comparator group; the incidence of an adverse renal event was 3.3 and 2.2 per 1000 person-years, respectively; and the incidence of a neurovestibular or fall-associated event was 19.1 and 16.6 per 1000 person-years. The relative increase in the risk of each safety-outcome event with antihypertensive treatment as compared with placebo or usual care did not appear to vary across deciles. CONCLUSIONS: Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
-          "keyFindings": "Blood-pressure lowering was associated with a decreased risk of major cardiovascular events across the risk spectrum, including a predicted 5-year risk below 4%. (Funded by the British Heart Foundation; PROSPERO registry number, CRD42018099283.).",
-          "source": "PubMed",
-          "clinicalImpact": {
-            "score": 90,
-            "label": "Alta",
-            "rationale": "Meta-análisis publicado en New England Journal of Medicine con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
-          }
-        }
-      ]
-    },
-    {
       "id": "dialisis",
       "name": "Terapia Renal Sustitutiva",
       "color": "#0277BD",
@@ -380,6 +449,25 @@
           }
         },
         {
+          "id": "dialisis-42982076",
+          "title": "Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial",
+          "journal": "The Lancet",
+          "authors": "Caskey FJ, Worthington J, Liu Y, MacNeill SJ, et al.",
+          "year": 2026,
+          "doi": "10.1016/S0140-6736(26)01818-0",
+          "url": "https://doi.org/10.1016/S0140-6736(26)01818-0",
+          "evidenceLevel": "Ensayo Clínico Aleatorizado",
+          "evidenceRank": 3,
+          "abstract": "BACKGROUND: The comparative effectiveness of conservative kidney management and dialysis in older people (aged ≥80 years regardless of frailty and comorbidity or aged 65-79 years if frailty or multimorbidity are present) living with kidney failure is unknown. We aimed to assess the relative effectiveness of preparing for responsive management-a protocolised version of conservative kidney management-and preparing for renal dialysis. METHODS: Prepare for Kidney Care was a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial conducted in 31 kidney centres in England, Wales, Scotland, and Northern Ireland. Eligible patients had an estimated glomerular filtration rate below 15 mL/min per 1·73 m2, confirmed by at least one confirmatory reading in the 12 months preceding consent that was not due to acute kidney injury, and were either aged 80 years or older, or aged 65-79 years with a WHO performance status of at least 3 or a Davies comorbidity score of at least 2. Eligible participants were randomly assigned (1:1) to prepare for responsive management-a patient-centred approach focused on slowing disease progression, active symptom management, and preserving quality of life without the use of dialysis or kidney transplantation-or to prepare for renal dialysis. Randomisation was stratified by centre and minimised by age; a centralised system ensured allocation concealment until randomisation had taken place. The primary outcome was the mean difference in quality-adjusted life-years (QALYs), combining length and health-related quality of life from the patient-reported EQ-5D-5L scale, including all follow-up from randomisation to Aug 31, 2025. The primary outcome was analysed by intention to treat in the full analysis set, which included all randomly assigned participants, with missing EQ-5D-5L values for living participants imputed. Harms (hospital admissions and dialysis access complications) and adverse events (deaths and hospital admissions, by cause) were assessed in the full analysis set. The trial was registered with ISRCTN, 17133653 (completed). FINDINGS: From July 1, 2017, to Aug 31, 2024, 6120 patients were screened across 31 kidney centres in the UK, 445 (7%) of whom were eligible and agreed to be randomly assigned. 228 (51%) of 445 participants were randomly assigned to prepare for responsive management and 217 (49%) of 445 participants were randomly assigned to prepare for renal dialysis. Median age was 82 years (IQR 80 to 86) and 137 (31%) of 445 participants were female. After a mean follow-up duration of 4·5 years (SD 2·1), mean QALYs were 1·354 (95% CI 1·201 to 1·508) in the prepare for responsive management group and 1·472 (1·288 to 1·655) in the prepare for renal dialysis group (adjusted mean difference -0·147 [95% CI -0·350 to 0·056] p=0·16). Specific harms outcomes were not prespecified, but hospital admission rates were similar in the two groups and dialysis access complications were significantly lower in the prepare for responsive management group (adjusted incident rate ratio 0·41 [95% CI 0·19 to 0·88]), based on 74 events in 36 participants across both groups. There were 667 serious adverse events in the prepare for responsive management group (157 [69%] of 228 participants died, with 510 hospital admissions) and 578 in the prepare for renal dialysis group (136 [63%] of 217 participants died, with 442 hospital admissions). None of these serious adverse events met the criteria for expedited reporting. INTERPRETATION: Among older people living with kidney failure and frailty or multimorbidity, we found no evidence that either preparing for responsive management or preparing for renal dialysis was superior in terms of QALYs over a mean follow-up duration of 4·5 years. This trial provides novel comparative information for clinical decision making. FUNDING: National Institute for Health Research Health Technology Assessment programme.",
+          "keyFindings": "Among older people living with kidney failure and frailty or multimorbidity, we found no evidence that either preparing for responsive management or preparing for renal dialysis was superior in terms of QALYs over a mean follow-up duration of 4·5 years. This trial provides novel comparative information for clinical decision making.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 83,
+            "label": "Alta",
+            "rationale": "RCT publicado en The Lancet con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
+          }
+        },
+        {
           "id": "dialisis-42749052",
           "title": "A randomized cross-over trial of pre- and post-filter hemodiafiltration modalities in children on maintenance dialysis - effects on solute removal and blood pressure",
           "journal": "Kidney International",
@@ -396,25 +484,6 @@
             "score": 72,
             "label": "Alta",
             "rationale": "RCT publicado en Kidney International con resultado positivo en un escenario clínico común — alta probabilidad de modificar la práctica nefrológica."
-          }
-        },
-        {
-          "id": "dialisis-42319856",
-          "title": "Comparing Catheters with Fistulas in Older Patients Starting Hemodialysis: A Pilot Randomized Controlled Trial",
-          "journal": "Journal of the American Society of Nephrology",
-          "authors": "Quinn RR, Oliver MJ, Wald R, Hiremath S, et al.",
-          "year": 2026,
-          "doi": "10.1681/ASN.0000001160",
-          "url": "https://doi.org/10.1681/ASN.0000001160",
-          "evidenceLevel": "Ensayo Clínico Aleatorizado",
-          "evidenceRank": 3,
-          "abstract": "KEY POINTS: We assessed the feasibility of randomizing hemodialysis patients to an attempt at creating an arteriovenous fistulas with central venous catheters for vascular access. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients had strong preferences regarding choice of vascular access, reinforcing the central importance of shared decision making. BACKGROUND: Fistulas are the preferred form of vascular access and historically have been recommended by guidelines because they were associated with improved clinical outcomes and costs. However, there has never been a randomized comparison of catheters with fistulas, and the evidence on which recommendations were based is observational with potential for bias. METHODS: A pilot randomized controlled trial was conducted in 12 hemodialysis centers in Canada and Australia. Patients aged 55 years and older who started hemodialysis using a tunneled or nontunneled central venous catheter for vascular access were randomized to an attempt at fistula creation or continued use of a tunneled central venous hemodialysis catheter. The primary outcome was feasibility, as measured by the proportion of eligible patients who consented to randomization and the proportion of patients randomized to the fistula group who underwent fistula placement within 90 days. Secondary outcomes included invasive access-related procedures, hospitalizations, access-related infections, tissue plasminogen activator usage, and death. RESULTS: A total of 1287 patients were screened, and 67 patients underwent randomization. A total of 25% of eligible patients agreed to randomization, and 71% randomized to the fistula arm underwent fistula placement within 90 days. The most common reason patients declined to participate in the trial was that they preferred to continue to dialyze with their catheter. Patients randomized to fistulas had nominally more access-related interventions, hospitalizations, and bacteremia (most of which were catheter related) while the catheter group experienced greater reliance on thrombolytic therapy. CONCLUSIONS: Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION NUMBER: ClinicalTrials.gov, NCT02675569 .",
-          "keyFindings": "Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION",
-          "source": "PubMed",
-          "clinicalImpact": {
-            "score": 64,
-            "label": "Moderada",
-            "rationale": "RCT en Journal of the American Society of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
           }
         },
         {
@@ -437,22 +506,22 @@
           }
         },
         {
-          "id": "dialisis-42096518",
-          "title": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure",
-          "journal": "Nephrology Dialysis Transplantation",
-          "authors": "Lu J, Zhou Y, Pang S, Lai R, et al.",
+          "id": "dialisis-42319856",
+          "title": "Comparing Catheters with Fistulas in Older Patients Starting Hemodialysis: A Pilot Randomized Controlled Trial",
+          "journal": "Journal of the American Society of Nephrology",
+          "authors": "Quinn RR, Oliver MJ, Wald R, Hiremath S, et al.",
           "year": 2026,
-          "doi": "10.1093/ndt/gfag105",
-          "url": "https://doi.org/10.1093/ndt/gfag105",
+          "doi": "10.1681/ASN.0000001160",
+          "url": "https://doi.org/10.1681/ASN.0000001160",
           "evidenceLevel": "Ensayo Clínico Aleatorizado",
           "evidenceRank": 3,
-          "abstract": "BACKGROUND: Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake. METHODS: Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their final dialysis modality was decided or 6 months after enrollment. The primary study outcome was change in PD choice. RESULTS: A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95% CI: 1.19-3.50, P = .010], prior knowledge of KRT (OR = 2.09, 95% CI: 1.12-3.89, P = .021) and higher education level (OR = 3.11, 95% CI: 1.18-8.16, P = .021, ref: illiterate/primary school) were independent determinants associated with an increased likelihood of PD choice. There was no significant difference in the assessment results of self-care PD ability between patients who chose PD and those who selected hemodialysis. CONCLUSIONS: Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
-          "keyFindings": "Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+          "abstract": "KEY POINTS: We assessed the feasibility of randomizing hemodialysis patients to an attempt at creating an arteriovenous fistulas with central venous catheters for vascular access. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients had strong preferences regarding choice of vascular access, reinforcing the central importance of shared decision making. BACKGROUND: Fistulas are the preferred form of vascular access and historically have been recommended by guidelines because they were associated with improved clinical outcomes and costs. However, there has never been a randomized comparison of catheters with fistulas, and the evidence on which recommendations were based is observational with potential for bias. METHODS: A pilot randomized controlled trial was conducted in 12 hemodialysis centers in Canada and Australia. Patients aged 55 years and older who started hemodialysis using a tunneled or nontunneled central venous catheter for vascular access were randomized to an attempt at fistula creation or continued use of a tunneled central venous hemodialysis catheter. The primary outcome was feasibility, as measured by the proportion of eligible patients who consented to randomization and the proportion of patients randomized to the fistula group who underwent fistula placement within 90 days. Secondary outcomes included invasive access-related procedures, hospitalizations, access-related infections, tissue plasminogen activator usage, and death. RESULTS: A total of 1287 patients were screened, and 67 patients underwent randomization. A total of 25% of eligible patients agreed to randomization, and 71% randomized to the fistula arm underwent fistula placement within 90 days. The most common reason patients declined to participate in the trial was that they preferred to continue to dialyze with their catheter. Patients randomized to fistulas had nominally more access-related interventions, hospitalizations, and bacteremia (most of which were catheter related) while the catheter group experienced greater reliance on thrombolytic therapy. CONCLUSIONS: Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION NUMBER: ClinicalTrials.gov, NCT02675569 .",
+          "keyFindings": "Findings from this trial suggest that conducting a definitive randomized trial of fistulas versus catheters is not feasible in the current climate. There was no signal of harm associated with randomization to the catheter strategy, and most outcomes favored the catheter group. Patients exhibited strong preferences regarding choice of vascular access. CLINICAL TRIAL REGISTRY NAME AND REGISTRATION",
           "source": "PubMed",
           "clinicalImpact": {
-            "score": 60,
+            "score": 64,
             "label": "Moderada",
-            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+            "rationale": "RCT en Journal of the American Society of Nephrology — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
           }
         },
         {
@@ -470,44 +539,6 @@
           "source": "PubMed",
           "clinicalImpact": {
             "score": 34,
-            "label": "Baja",
-            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
-          }
-        },
-        {
-          "id": "dialisis-42910441",
-          "title": "Self-management barriers in dialysis patients: a target for improving health outcomes",
-          "journal": "Journal of Nephrology",
-          "authors": "Driehuis E, Meuleman Y, Hobo SGD, Bonenkamp AA, et al.",
-          "year": 2026,
-          "doi": "10.1093/joneph/aajag191",
-          "url": "https://doi.org/10.1093/joneph/aajag191",
-          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
-          "evidenceRank": 4,
-          "abstract": "BACKGROUND: Adequate self-management behaviours may improve health outcomes, but dialysis patients often struggle to adopt and maintain these behaviours. Therefore, we aimed to 1) identify self-management barriers in dialysis patients, 2) assess their relation to patient characteristics, and 3) assess their effect on clinical and patient-reported outcomes. METHODS: We conducted a multicentre, longitudinal cohort study in adult incident dialysis patients who filled in the Self-Management Screening questionnaire. Descriptive analyses were performed to assess the extent of self-management barriers. The relation between patient characteristics and self-management barriers was determined using Spearman's rank correlation coefficient. The impact of self-management barriers on health outcomes was investigated using linear and Cox regression models. RESULTS: In 1518 dialysis patients, self-management barriers were common across a wide range of domains (eg self-efficacy, coping, and social support). Sex, age, educational level, cohabitation, dialysis modality, and comorbidity were associated with the extent of individual self-management barriers and the total number of barriers. Moreover, a higher number of self-management barriers was associated with poorer mental and physical health-related quality of life, and with a higher symptom number and burden at 6 and 12 months after dialysis initiation. CONCLUSIONS: Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
-          "keyFindings": "Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
-          "source": "PubMed",
-          "clinicalImpact": {
-            "score": 30,
-            "label": "Baja",
-            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
-          }
-        },
-        {
-          "id": "dialisis-42687747",
-          "title": "Olfactory dysfunction in hemodialysis patients: baseline differences and longitudinal changes compared with healthy controls",
-          "journal": "Journal of Nephrology",
-          "authors": "Yıldırım S, Turgay G, Bal AZ, Tutal E, et al.",
-          "year": 2026,
-          "doi": "10.1093/joneph/aajag186",
-          "url": "https://doi.org/10.1093/joneph/aajag186",
-          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
-          "evidenceRank": 4,
-          "abstract": "BACKGROUND: Olfactory dysfunction is increasingly recognized in patients with chronic kidney disease, particularly among those receiving maintenance hemodialysis (HD). Despite its potential clinical relevance for nutrition and quality of life, longitudinal data on olfactory function in HD patients remain limited. METHODS: This prospective observational study included 100 patients undergoing maintenance HD and 52 healthy controls. Olfactory function was assessed using the identification component of the Sniffin' Sticks Test and expressed as the percentage of correctly identified odors. Sixty HD patients underwent repeat olfactory testing after approximately one year. Multivariable regression models were used to evaluate clinical and biochemical factors associated with baseline olfactory function and its longitudinal change. RESULTS: Baseline olfactory identification scores were significantly lower in HD patients compared with controls (60.6% vs 76.1%, P < .001). Overall, 91% of HD patients exhibited olfactory dysfunction, including 74% with hyposmia and 17% with anosmia. Higher global cognitive function scores (β = .42, P = .001) and higher serum albumin levels (β = .29, P = .015) were independently associated with better baseline olfactory performance. Baseline olfactory performance independently predicted longitudinal change (β = .012, P = .006), whereas dialysis adequacy (Kt/V) was not associated with olfactory outcomes. CONCLUSIONS: Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
-          "keyFindings": "Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
-          "source": "PubMed",
-          "clinicalImpact": {
-            "score": 30,
             "label": "Baja",
             "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
@@ -549,31 +580,43 @@
             "label": "Baja",
             "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
-        }
-      ]
-    },
-    {
-      "id": "nefrolitiasis",
-      "name": "Nefrolitiasis y Uropatías",
-      "color": "#E65100",
-      "articles": [
+        },
         {
-          "id": "nefrolitiasis-42096532",
-          "title": "Lanthanum carbonate does not reduce urinary oxalate excretion in hyperoxaluric kidney stone formers",
-          "journal": "Nephrology Dialysis Transplantation",
-          "authors": "Van de Perre E, Tielemans C, De Clerck D, Pozdzik A, et al.",
+          "id": "dialisis-42687747",
+          "title": "Olfactory dysfunction in hemodialysis patients: baseline differences and longitudinal changes compared with healthy controls",
+          "journal": "Journal of Nephrology",
+          "authors": "Yıldırım S, Turgay G, Bal AZ, Tutal E, et al.",
           "year": 2026,
-          "doi": "10.1093/ndt/gfag103",
-          "url": "https://doi.org/10.1093/ndt/gfag103",
-          "evidenceLevel": "Ensayo Clínico Aleatorizado",
-          "evidenceRank": 3,
-          "abstract": "BACKGROUND AND HYPOTHESIS: Hyperoxaluria is an important risk factor for kidney stone formation. Currently available treatment options for idiopathic hyperoxaluria have limited efficacy and are difficult to maintain in the long-term. Preclinical data suggested that lanthanum carbonate (LaCa) might efficiently bind oxalate. In this multicenter, open-label, dose-response study, we assessed the efficacy and safety of LaCa in the reduction of urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. METHODS: Stone formers with urinary oxalate excretion >45 mg/24 h were treated with LaCa at a dose of 750 mg daily during a first 14-day treatment period, followed by a second 14-day treatment period with 1500 mg LaCa daily. The study was powered for the primary efficacy endpoint of detecting a ≥20% urinary oxalate excretion reduction after the first treatment period (AFTP). Secondary endpoints were the incremental reduction of urinary oxalate excretion with LaCa dose increase to 1500 mg during the second treatment period and the effect on serum phosphate and urinary phosphate excretion. RESULTS: Forty-four patients started the study, 42 completed the 2 months follow-up. LaCa treatment with both the 750 and 1500 mg dose had no effect on urinary oxalate excretion [52.0 mg/24 h at baseline (BL), 49.1 mg/24 h AFTP (P = .25), and 52.6 mg/24 h after second treatment period (ASTP; P = .01 compared to AFTP, P = .86 compared to BL)]. Urinary phosphate/creatinine ratio and fractional excretion (FE) of phosphate decreased significantly after treatment with 1500 mg LaCa (17.1 mmol/g at BL, 15.2 mmol/g ASTP, P = .003 for urinary phosphate/creatinine ratio and 16.6% at BL, 14.7% ASTP, P = .002 for FE phosphate), while LaCa had no effect on serum phosphate (0.97 mmol/l at BL, 0.95 mmol/l ASTP, P = .29). CONCLUSION: Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
-          "keyFindings": "Short-term treatment with LaCa at doses up to 1500 mg did not reduce urinary oxalate excretion in stone formers with idiopathic hyperoxaluria. Urinary phosphate excretion decreased without effect on serum phosphate.Clinical trial registration number (ClinicalTrials.gov) NCT03346369.",
+          "doi": "10.1093/joneph/aajag186",
+          "url": "https://doi.org/10.1093/joneph/aajag186",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Olfactory dysfunction is increasingly recognized in patients with chronic kidney disease, particularly among those receiving maintenance hemodialysis (HD). Despite its potential clinical relevance for nutrition and quality of life, longitudinal data on olfactory function in HD patients remain limited. METHODS: This prospective observational study included 100 patients undergoing maintenance HD and 52 healthy controls. Olfactory function was assessed using the identification component of the Sniffin' Sticks Test and expressed as the percentage of correctly identified odors. Sixty HD patients underwent repeat olfactory testing after approximately one year. Multivariable regression models were used to evaluate clinical and biochemical factors associated with baseline olfactory function and its longitudinal change. RESULTS: Baseline olfactory identification scores were significantly lower in HD patients compared with controls (60.6% vs 76.1%, P < .001). Overall, 91% of HD patients exhibited olfactory dysfunction, including 74% with hyposmia and 17% with anosmia. Higher global cognitive function scores (β = .42, P = .001) and higher serum albumin levels (β = .29, P = .015) were independently associated with better baseline olfactory performance. Baseline olfactory performance independently predicted longitudinal change (β = .012, P = .006), whereas dialysis adequacy (Kt/V) was not associated with olfactory outcomes. CONCLUSIONS: Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
+          "keyFindings": "Olfactory dysfunction is highly prevalent in patients undergoing maintenance hemodialysis and is closely linked to cognitive and serum albumin levels. Longitudinal olfactory trajectories vary across individuals and did not appear to be strongly associated with dialysis adequacy in this cohort, suggesting that olfactory impairment may reflect overall disease burden rather than dialysis dose.",
           "source": "PubMed",
           "clinicalImpact": {
-            "score": 60,
-            "label": "Moderada",
-            "rationale": "RCT en Nephrology Dialysis Transplantation — puede influir en la práctica de centros especializados en nefrología o en actualizaciones de guías a medio plazo."
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
+          }
+        },
+        {
+          "id": "dialisis-42910441",
+          "title": "Self-management barriers in dialysis patients: a target for improving health outcomes",
+          "journal": "Journal of Nephrology",
+          "authors": "Driehuis E, Meuleman Y, Hobo SGD, Bonenkamp AA, et al.",
+          "year": 2026,
+          "doi": "10.1093/joneph/aajag191",
+          "url": "https://doi.org/10.1093/joneph/aajag191",
+          "evidenceLevel": "Estudio Multicéntrico / Cohorte",
+          "evidenceRank": 4,
+          "abstract": "BACKGROUND: Adequate self-management behaviours may improve health outcomes, but dialysis patients often struggle to adopt and maintain these behaviours. Therefore, we aimed to 1) identify self-management barriers in dialysis patients, 2) assess their relation to patient characteristics, and 3) assess their effect on clinical and patient-reported outcomes. METHODS: We conducted a multicentre, longitudinal cohort study in adult incident dialysis patients who filled in the Self-Management Screening questionnaire. Descriptive analyses were performed to assess the extent of self-management barriers. The relation between patient characteristics and self-management barriers was determined using Spearman's rank correlation coefficient. The impact of self-management barriers on health outcomes was investigated using linear and Cox regression models. RESULTS: In 1518 dialysis patients, self-management barriers were common across a wide range of domains (eg self-efficacy, coping, and social support). Sex, age, educational level, cohabitation, dialysis modality, and comorbidity were associated with the extent of individual self-management barriers and the total number of barriers. Moreover, a higher number of self-management barriers was associated with poorer mental and physical health-related quality of life, and with a higher symptom number and burden at 6 and 12 months after dialysis initiation. CONCLUSIONS: Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
+          "keyFindings": "Dialysis patients frequently experience self-management barriers across many domains and the extent differs depending on patient characteristics. Self-management barriers negatively impact patient-reported outcomes over time. Our findings highlight the importance of systematic, personalised, multicomponent self-management support in dialysis care, as this is an important target to improve health outcomes in this population.",
+          "source": "PubMed",
+          "clinicalImpact": {
+            "score": 30,
+            "label": "Baja",
+            "rationale": "Estudio de cohorte con evidencia limitada o resultado no concluyente — impacto inmediato en práctica clínica nefrológica reducido."
           }
         }
       ]
